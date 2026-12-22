@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ศูนย์ฐานข้อมูลตรวจรายงานการประชุมวุฒิสภา (Google AI Studio Hub)</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --primary: #1b3a6b;
+      --accent: #2563eb;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Sarabun', 'Segoe UI', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    header {
+      background: linear-gradient(135deg, #102a54, #1e40af);
+      color: #fff;
+      padding: 24px 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 20px; }
+    header h1 { margin: 0 0 6px; font-size: 1.55rem; }
+    header p { margin: 0; opacity: 0.9; font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.05);
+      margin-bottom: 20px;
+    }
+    .stat-card { margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between; }
+    .stat-title { font-weight: 700; font-size: 1rem; color: var(--primary); margin-bottom: 6px; }
+    .stat-count { font-size: 1.7rem; font-weight: 800; color: var(--accent); margin: 4px 0; }
+    .stat-meta { font-size: 0.82rem; color: var(--muted); margin-bottom: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      background: var(--accent); color: #fff; border: none; border-radius: 8px;
+      padding: 8px 14px; font-size: 0.9rem; font-weight: 600; cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: #1d4ed8; }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-outline {
+      background: #fff; color: var(--primary); border: 1px solid #cbd5e1;
+    }
+    .btn-outline:hover { background: #f1f5f9; }
+    .btn-ok { background: var(--ok); }
+    .btn-ok:hover { background: #166534; }
+    .btn-sm { padding: 6px 10px; font-size: 0.82rem; }
+    .section-title { font-size: 1.15rem; font-weight: 700; color: var(--primary); margin: 0 0 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    textarea, input[type="text"] {
+      width: 100%; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px 12px;
+      font-family: inherit; font-size: 0.95rem;
+    }
+    .badge {
+      display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
+    }
+    .badge-ok { background: var(--ok-bg); color: var(--ok); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn); }
+    .result-item {
+      border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-top: 10px; background: #fafcff;
+    }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .tab { padding: 7px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; font-weight: 600; }
+    .tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    pre.preview {
+      background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 10px;
+      max-height: 420px; overflow: auto; font-size: 0.86rem; white-space: pre-wrap;
+    }
+    .code-box {
+      background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 12px;
+      font-family: Consolas, monospace; font-size: 0.84rem; white-space: pre-wrap;
+    }
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; background: #0f172a; color: #fff;
+      padding: 10px 16px; border-radius: 8px; opacity: 0; pointer-events: none; transition: opacity 0.25s;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="padding: 0 20px;">
+      <h1>🏛️ ศูนย์ฐานข้อมูลตรวจรายงานการประชุมวุฒิสภา (Google AI Studio Hub)</h1>
+      <p>ระบบซิงก์ไฟล์ข้อความนิ่ง (.txt) อัตโนมัติสำหรับ Google AI Studio URL Context — รายชื่อ สว. · คำทับศัพท์กิจวุฒิ · ๓ เว็บราชบัณฑิตฯ · หลักเกณฑ์สำนักฯ</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <div class="section-title">
+        <span>📡 สถานะการซิงก์ข้อมูลล่าสุด (อัปเดตอัตโนมัติทุกวัน ๐๒:๐๐ น.)</span>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-outline btn-sm" onclick="copyAllAiStudioSnippet()">📋 คัดลอกชุดลิงก์ทั้งหมดสำหรับ AI Studio</button>
+          <button id="syncBtn" class="btn btn-sm" style="display:none;" onclick="triggerSync()">🔄 ซิงก์ข้อมูลเดี๋ยวนี้</button>
+        </div>
+      </div>
+      <div id="lastChecked" style="font-size:0.88rem; color:var(--muted); margin-bottom:14px;">กำลังโหลดสถานะ...</div>
+      <div class="grid" id="statusGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">
+        <span>🔍 เครื่องมือเช็กคำทับศัพท์สด (กิจวุฒิ + ๓ เว็บราชบัณฑิตยสภา)</span>
+        <span id="apiModeBadge" class="badge badge-warn">โหมดหน้าเว็บนิ่ง (GitHub Pages)</span>
+      </div>
+      <p style="margin:0 0 10px; font-size:0.9rem; color:var(--muted);">
+        พิมพ์คำที่ต้องการตรวจ (๑ คำต่อ ๑ บรรทัด เช่น <code>software</code>, <code>visa</code> หรือ <code>บล็อกเชน | blockchain</code>) ระบบจะเช็กตามเกณฑ์สำนักฯ โดยแยกผลห้ามวงเล็บ/ต้องวงเล็บให้อัตโนมัติ
+      </p>
+      <textarea id="wordInput" rows="3" placeholder="ตัวอย่าง:&#10;software&#10;visa&#10;brand"></textarea>
+      <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="checkBtn" class="btn" onclick="checkWords()">ตรวจคำทับศัพท์</button>
+        <button id="saveWatchBtn" class="btn btn-ok" style="display:none;" onclick="saveCheckedToWatch()">💾 บันทึกคำที่ตรวจแล้วลง orst_verified.txt</button>
+      </div>
+      <div id="checkResults"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">
+        <span>📄 ดูตัวอย่างและค้นหาในไฟล์ฐานข้อมูล (.txt)</span>
+      </div>
+      <div class="tabs">
+        <button class="tab active" onclick="loadPreview('senators.txt', this)">รายชื่อ สว. (senators.txt)</button>
+        <button class="tab" onclick="loadPreview('kitwut_terms.txt', this)">คำทับศัพท์กิจวุฒิ (kitwut_terms.txt)</button>
+        <button class="tab" onclick="loadPreview('orst_verified.txt', this)">คลังราชบัณฑิตฯ (orst_verified.txt)</button>
+        <button class="tab" onclick="loadPreview('rules_update.txt', this)">หลักเกณฑ์เพิ่มเติม (rules_update.txt)</button>
+      </div>
+      <input type="text" id="previewSearch" placeholder="พิมพ์คำค้นหาเพื่อกรองบรรทัดในไฟล์นี้..." oninput="renderPreview()" style="margin-bottom:10px;" />
+      <pre class="preview" id="previewBox">กำลังโหลดข้อมูล...</pre>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const BASE_URL = window.location.href.replace(/\/[^/]*$/, '/').replace(/\/+$/, '');
+    let localApiAvailable = false;
+    let currentPreviewText = '';
+    let lastCheckedResults = [];
+
+    const SOURCE_META = [
+      { key: 'senators', title: '๑. รายชื่อสมาชิกวุฒิสภา', file: 'data/senators.txt', unit: 'คน' },
+      { key: 'kitwut_terms', title: '๒. คำทับศัพท์กิจวุฒิ', file: 'data/kitwut_terms.txt', unit: 'รายการ' },
+      { key: 'orst_verified', title: '๓. คลังคำราชบัณฑิตฯ', file: 'data/orst_verified.txt', unit: 'คำ' },
+      { key: 'rules_update', title: '๔. หลักเกณฑ์เพิ่มเติม', file: 'data/rules_update.txt', unit: 'บรรทัด' },
+    ];
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2500);
+    }
+
+    function copyText(text, label) {
+      navigator.clipboard.writeText(text).then(() => showToast('คัดลอก' + label + 'แล้ว'));
+    }
+
+    function getFullUrl(relFile) {
+      return `${BASE_URL}/${relFile}`;
+    }
+
+    function copyAllAiStudioSnippet() {
+      const snippet = [
+        '### แหล่งข้อมูลอ้างอิงสดที่อัปเดตอัตโนมัติ (ใช้ URL Context อ่านตรงจากไฟล์ข้อความเหล่านี้เท่านั้น)',
+        `* **รายชื่อสมาชิกวุฒิสภาล่าสุด (ครบทุกคน):** ${getFullUrl('data/senators.txt')}`,
+        `* **ฐานข้อมูลคำทับศัพท์กิจวุฒิล่าสุด:** ${getFullUrl('data/kitwut_terms.txt')}`,
+        `* **คลังคำทับศัพท์ที่ผ่านการเช็กจริงจาก ๓ เว็บราชบัณฑิตฯ (แยกกลุ่มห้ามวงเล็บ/ต้องวงเล็บชัดเจน):** ${getFullUrl('data/orst_verified.txt')}`,
+        `* **ประกาศและหลักเกณฑ์อัปเดตเพิ่มเติม:** ${getFullUrl('data/rules_update.txt')}`,
+      ].join('\n');
+      copyText(snippet, 'ชุดลิงก์สำหรับวางใน AI Studio ');
+    }
+
+    async function loadManifest() {
+      try {
+        const res = await fetch('data/manifest.json?t=' + Date.now());
+        const m = await res.json();
+        document.getElementById('lastChecked').textContent = 'ตรวจสอบล่าสุด: ' + (m.last_checked_ict || '-');
+        const grid = document.getElementById('statusGrid');
+        grid.innerHTML = SOURCE_META.map((s) => {
+          const info = (m.sources && m.sources[s.key]) || {};
+          const fullUrl = getFullUrl(s.file);
+          const statusBadge = info.status === 'ok'
+            ? '<span class="badge badge-ok">ปกติ</span>'
+            : '<span class="badge badge-warn">รอซิงก์/ใช้ข้อมูลเดิม</span>';
+          return `
+            <div class="card stat-card">
+              <div>
+                <div class="stat-title">${s.title} ${statusBadge}</div>
+                <div class="stat-count">${info.count ?? '-'} <span style="font-size:0.9rem;font-weight:500;color:var(--muted)">${s.unit}</span></div>
+                <div class="stat-meta">อัปเดตล่าสุด: ${info.last_updated_ict || info.checked_at_ict || '-'}</div>
+              </div>
+              <div style="display:flex; gap:6px;">
+                <button class="btn btn-sm" style="flex:1;" onclick="copyText('${fullUrl}', 'ลิงก์ ${s.file} ')">คัดลอกลิงก์ AI Studio</button>
+                <a class="btn btn-outline btn-sm" href="${s.file}" target="_blank" style="text-decoration:none;">เปิด</a>
+              </div>
+            </div>
+          `;
+        }).join('');
+      } catch (e) {
+        document.getElementById('lastChecked').textContent = 'ยังไม่พบไฟล์ manifest.json — กรุณารัน npm run sync';
+      }
+    }
+
+    async function detectLocalApi() {
+      try {
+        const res = await fetch('/api/health');
+        if (res.ok) {
+          localApiAvailable = true;
+          const badge = document.getElementById('apiModeBadge');
+          badge.className = 'badge badge-ok';
+          badge.textContent = '🟢 เชื่อมต่อ Local Server (เช็กสด + บันทึกได้)';
+          document.getElementById('syncBtn').style.display = 'inline-flex';
+        }
+      } catch (_) {}
+    }
+
+    async function checkWords() {
+      const text = document.getElementById('wordInput').value.trim();
+      if (!text) return;
+      if (!localApiAvailable) {
+        document.getElementById('checkResults').innerHTML = `
+          <div class="result-item">
+            <b>ℹ️ การเช็กคำสดกับ ๓ เว็บราชบัณฑิตฯ ต้องรันผ่านเครื่องของคุณ (Local Dashboard)</b><br/>
+            เปิดเทอร์มินัลในโฟลเดอร์โปรเจกต์แล้วพิมพ์ <code>npm run dashboard</code> จากนั้นเปิด <code>http://localhost:3000</code> เพื่อเช็กคำสดและบันทึกลง <code>orst_verified.txt</code> ได้ทันทีครับ
+          </div>`;
+        return;
+      }
+      const btn = document.getElementById('checkBtn');
+      btn.disabled = true;
+      btn.textContent = 'กำลังตรวจสอบกับ ๓ เว็บราชบัณฑิตฯ...';
+      try {
+        const res = await fetch('/api/check-words', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ words: text }),
+        });
+        const data = await res.json();
+        lastCheckedResults = data.results || [];
+        document.getElementById('saveWatchBtn').style.display = lastCheckedResults.length ? 'inline-flex' : 'none';
+        document.getElementById('checkResults').innerHTML = lastCheckedResults.map((r) => {
+          const isNoParen = r.verdict === 'NO_PARENTHESIS';
+          const badge = isNoParen
+            ? '<span class="badge badge-ok">✅ ใช้ภาษาไทยล้วน ไม่ต้องวงเล็บ</span>'
+            : '<span class="badge badge-warn">📌 ต้องใส่วงเล็บภาษาอังกฤษครั้งแรกของวาระ</span>';
+          const kitwutHtml = r.kitwut_matches && r.kitwut_matches.length
+            ? `<div style="margin-top:6px;font-size:0.85rem;color:#1e40af;"><b>พบในกิจวุฒิ:</b> ${r.kitwut_matches.join(' | ')}</div>`
+            : '';
+          const translitRef = r.sources?.transliteration_ref_only?.entries?.[0]?.transcription || '-';
+          return `
+            <div class="result-item">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+                <b style="font-size:1.05rem;">${r.thai || r.query} ${r.english ? `(${r.english})` : ''}</b>
+                ${badge}
+              </div>
+              <div style="margin-top:6px;font-size:0.9rem;"><b>เหตุผล:</b> ${r.reason}</div>
+              <div style="margin-top:4px;font-size:0.84rem;color:var(--muted);">
+                รูปสะกดอ้างอิง (transliteration.orst.go.th): <b>${translitRef}</b> (ใช้ดูรูปสะกดเท่านั้น ห้ามอ้างตัดวงเล็บ)
+              </div>
+              ${kitwutHtml}
+            </div>
+          `;
+        }).join('');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'ตรวจคำทับศัพท์';
+      }
+    }
+
+    async function saveCheckedToWatch() {
+      if (!lastCheckedResults.length) return;
+      const btn = document.getElementById('saveWatchBtn');
+      btn.disabled = true;
+      try {
+        const res = await fetch('/api/save-watch-words', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ entries: lastCheckedResults }),
+        });
+        const data = await res.json();
+        showToast(`บันทึกเพิ่ม ${data.added} คำ และสร้าง orst_verified.txt ใหม่แล้ว`);
+        loadManifest();
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function triggerSync() {
+      const btn = document.getElementById('syncBtn');
+      btn.disabled = true;
+      btn.textContent = 'กำลังซิงก์ข้อมูลทั้งหมด...';
+      try {
+        await fetch('/api/sync', { method: 'POST' });
+        showToast('ซิงก์ข้อมูลทุกแหล่งเรียบร้อยแล้ว');
+        loadManifest();
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🔄 ซิงก์ข้อมูลเดี๋ยวนี้';
+      }
+    }
+
+    async function loadPreview(filename, tabEl) {
+      document.querySelectorAll('.tab').forEach((t) => t.classList.remove('active'));
+      if (tabEl) tabEl.classList.add('active');
+      document.getElementById('previewBox').textContent = 'กำลังโหลด ' + filename + ' ...';
+      try {
+        const res = await fetch('data/' + filename + '?t=' + Date.now());
+        currentPreviewText = await res.text();
+        renderPreview();
+      } catch (e) {
+        document.getElementById('previewBox').textContent = 'ไม่สามารถโหลดไฟล์ ' + filename + ' ได้';
+      }
+    }
+
+    function renderPreview() {
+      const q = document.getElementById('previewSearch').value.trim().toLowerCase();
+      if (!q) {
+        document.getElementById('previewBox').textContent = currentPreviewText;
+        return;
+      }
+      const filtered = currentPreviewText
+        .split(/\r?\n/)
+        .filter((l) => l.toLowerCase().includes(q));
+      document.getElementById('previewBox').textContent =
+        filtered.length ? filtered.join('\n') : 'ไม่พบบรรทัดที่ตรงกับคำค้นหา';
+    }
+
+    detectLocalApi();
+    loadManifest();
+    loadPreview('senators.txt');
+  </script>
+</body>
+</html>

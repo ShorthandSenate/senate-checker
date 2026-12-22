@@ -1,0 +1,66 @@
+name: Daily Sync Senate Proofreading Hub (AI Studio)
+
+on:
+  schedule:
+    # 02:00 ICT (UTC+7) = 19:00 UTC every day
+    - cron: '0 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Playwright & Chromium
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Run Auto-Sync (Senate + Kitwut + ORST + Rules)
+        env:
+          RULES_REMOTE_TXT_URL: ${{ secrets.RULES_REMOTE_TXT_URL }}
+        run: npm run sync
+
+      - name: Commit updated knowledge files if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/ data/orst_verified_cache.json
+          if git diff --cached --quiet; then
+            echo "No data changes detected."
+          else
+            git commit -m "chore(sync): auto-update Senate & Kitwut knowledge hub [skip ci]"
+            git push
+          fi
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload public/ artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

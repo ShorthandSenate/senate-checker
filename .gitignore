@@ -20,3 +20,7 @@ Thumbs.db
 .clasp.json
 appsscript.json
 รหัส.js
+
+# Node.js
+node_modules/
+npm-debug.log*

@@ -1,0 +1,1825 @@
+# ฐานข้อมูลคำทับศัพท์ภาษาอังกฤษ คณะอนุกรรมาธิการตรวจรายงานการประชุมวุฒิสภา (กิจวุฒิ)
+Last Updated: 2026-12-22 08:37 ICT
+อัปเดตล่าสุด: 2026-12-22 08:37 ICT
+แหล่งอ้างอิง: https://script.google.com/macros/s/AKfycbys0Za-MFF-_t3fTAZalfpBlGGmN-DmA6492verjmoQX7T7m_F4MdB-hlhat4FiuoWm/exec
+จำนวนคำทับศัพท์ทั้งหมด: 1817 รายการ
+รูปแบบ: ภาษาอังกฤษ | คำทับศัพท์ภาษาไทย | หมายเหตุ
+====================================================================
+
+12th Fail | ทเว็ลฟท์เฟล
+able | เอเบิล
+Abnormal | แอ็บนอร์มัล
+ABS | เอบีเอส
+absolute | แอบโซลูต
+absolute majority | แอบโซลูตมาจอริตี
+absorb | แอ็บซอร์บ
+academy | อะคาเดมี
+account | แอ็กเคานต์
+accountability | แอกเคาน์ทาบิลิตี
+accounting | แอ็กเคาน์ติง
+Accounting Separation | แอ็กเคาน์ติงเซพาเรชัน
+acetaldehyde | แอซีทัลดีไฮด์
+AC Nielsen | เอซีนีลเซ็น
+across | อะครอส
+act | แอกต์
+ACT | แอ็กต์
+Action | แอ็กชัน
+active | แอ็กทีฟ | หมายเหตุ: คำตามหลักนิยม
+activity | แอ็กทิวิตี
+ACTWG | เอซีทีดับเบิลยูจี
+Addiction psychiatry | แอดดิกไซไคอาทรี
+add on | แอดออน
+adequate power | แอดิเควตพาวเวอร์
+admit | แอดมิต
+Ads Won't Cure | แอดส์โวนต์เคียวร์
+advanced | แอดวานซด์
+Advanced | แอดวานซ์
+Advanced Institute | แอดวานซด์อินสติทิวต์
+Advanced Research Projects Agency Network | แอดวานซ์รีเซิร์ชโพรเจ็กต์เอเจนซีเน็ตเวิร์ก
+Affair | แอฟแฟร์
+affairs | แอฟแฟส์
+Against | อะเก็นสต์
+agency | เอเจนซี
+agent | เอเจนต์
+aging society | เอจจิงโซไซตี
+Agreement | อะกรีเมนต์
+Agricultural | อะกรีคัลเชอรัล
+AI | เอไอ
+Aids | เอดส์ | หมายเหตุ: พจนานุกรม
+AIMAG | ไอแมก
+AIPA | ไอปา
+airbus | แอร์บัส
+Airport Rail Link | แอร์พอร์เรลลิงก์
+Airport Rail Link | แอร์พอร์ตเรลลิงก์
+Alaska | อะแลสกา
+Albert | แอลเบิร์ต
+Alert | อะเลิร์ต
+algorithm | อัลกอริทึม | หมายเหตุ: ตามหลักนิยม
+algorithm | แอลกอริทึม
+Alien | เอเลียน
+Allbaro | ออลล์บาโร
+alliance | อัลไลอันซ์
+All Singaporean is a swimmer | ออลสิงคโปเรียนอีสอะสวิมเมอร์
+All Thailand | ออลไทยแลนด์
+alone | อะโลน
+alternative | ออลเทอร์เนทีฟ
+ALTV | เอแอลทีวี
+Alzheimer | อัลไซเมอร์
+AM | เอเอ็ม
+amazing | อะเมซิง
+Amazon | แอมะซอน
+A-MED Home Ward Care | เอ-เมดโฮมวอร์ดแคร์
+amicus curiae | แอมิคัสคิวรีไอ
+amphetamine | แอมเฟทามีน
+amphibian | แอมฟิเบียน
+analog | แอนะล็อก
+Analysis | แอนะไลซิส
+analytics | แอนาไลติกส์
+Android | แอนดรอยด์
+animate | แอนิเมต
+anime | อานีเมะ
+another | อะนาเทอร์
+Antarctic | แอนตาร์กติก
+anti | แอนตี
+antibody | แอนติบอดี
+Anti-Corruption and Transparency Expert Working Group | แอนไท-คอร์รัปชันแอนด์ทรานสแปเรนซีเอ็กซ์เปิร์ตเวิร์กกิงกรุป
+Anti-SLAPP Law | แอนไท-สแลปป์ลอว์
+anywhere anytime | เอนีแวร์เอนีไทม์
+AOC | เอโอซี
+apartment | อะพาร์ตเมนต์
+APEC | เอเปก
+Apollo | อะพอลโล
+Apostille | อะพอสติลล์
+App | แอป
+application | แอปพลิเคชัน
+application Agri-Map | แอปพลิเคชันอะกรีแม็ป
+application C-SITE | แอปพลิเคชันซีไซต์
+application LINE | แอปพลิเคชันไลน์
+appreciation | แอปพรีซิเอชัน
+approach | แอปโพรช/อัปโพรช
+April Fools' Day | เอพริลฟูลส์เดย์
+Aquarium | อะแควเรียม
+ARCO | อาร์โก
+area based | แอเรียเบสด์
+Arizona | แอริโซนา
+Arms | อามส์
+ARPANET | อาร์พาเน็ต
+arrange | อาร์เรนจ์
+art | อาร์ต | หมายเหตุ: พจนานุกรม
+Art for All | อาร์ตฟอร์ออล
+Artificial Intelligence | อาร์ทิฟิเชียลอินเทลลิเจนซ์
+ASEAN Quality Assurance Network | อาเซียนควอลิตีแอสชัวรันซ์เน็ตเวิร์ก
+Asia | เอเชีย
+Asian Games | เอเชียนเกมส์
+Asian Indoor Games | เอเชียนอินดอร์เกมส์
+Asian Indoor & Martial Arts Games | เอเชียนอินดอร์แอนด์มาร์เชียลอาตส์เกมส์
+Asian Martial Arts Games | เอเชียนมาร์เชียลอาตส์เกมส์
+Asian Venture Philanthropy Network | เอเชียนเวนเชอร์ฟิแลนทรอพีเน็ตเวิร์ก
+Asia-Pacific | เอเชีย-แปซิฟิก
+ASOSAI | แอโซไซ
+asphaltic | แอสฟัลติก
+asset | แอสเซต
+at | แอต
+audit | ออดิต
+auditor | ออดิเตอร์
+auto | ออโต
+auto fill | ออโตฟิล
+Automate | ออโตเมต
+automation | ออโตเมชัน
+availability | อะเวละบิลิตี
+available | อะเวเลเบิล
+avocado | อาโวคาโด/แอโวคาโด
+Awards | อะวอดส์
+baby | เบบี
+babymime | เบบี้ไมม์
+back | แบ็ก
+backbone | แบ็กโบน
+backlog | แบ็กล็อก
+backpack | แบ็คแพ็ก
+backward | แบ็กเวิร์ด
+bad dream | แบดดรีม
+balance | บาลานซ์/บาลันซ์
+backpacker | แบ็กแพ็กเกอร์
+Bangalore | บังคาลอร์
+Bangkok Declaration | บางกอกเดคลาเรชัน
+Bangkok Goals | บางกอกโกลส์
+Bank of England | แบงก์ออฟอิงแลนด์
+Banteay Meanchey | บันทายมีชัย
+bargaining | บาร์เกนนิง
+barrier | แบร์ริเออร์
+base | เบส
+Based | เบสด์
+basic | เบสิก
+basic research | เบสิกรีเซิร์ช
+Bath | บาท
+Battered | แบตเตอด์
+battered | แบตเติร์ด
+battery | แบตเตอรี่ | หมายเหตุ: พจนานุกรม
+BBC | บีบีซี
+BCG Economy Model | บีซีจีอีคอนอมีโมเดล
+BCG-NAGA Belt Road | บีซีจีนากาเบลต์โรด
+BCG quick win | บีซีจีควิกวิน
+bearish | แบริช
+before | บิฟอร์
+Belt and Road Initiative | เบลต์แอนด์โรดอินิทิเอทีฟ
+benchmark | เบนช์มาร์ก
+Benz | เบนซ์
+best | เบสต์
+best practice | เบสต์แพร็กทิซ
+beta-agonist | เบตาแอโกนิสต์
+better is expected | เบตเทอร์อีสเอ็กซเป็กเต็ด
+Bidding | บิดดิง
+big data | บิ๊กเดตา
+Big Data Analytics | บิ๊กเดตาแอนาไลติกส์
+bill | บิล
+billboard | บิลบอร์ด | หมายเหตุ: ศัพท์บัญญัติ
+Bill Gates | บิลล์ เกตส์
+binance | ไบแนนซ์
+Biochar | ไบโอชาร์
+Bio-Circular-Green Economy Model | ไบโอเซอร์คิวลาร์กรีนอีคอนอมีโมเดล
+Bioeconomy | ไบโออีคอนอมี
+biometric | ไบโอเมทริก
+biometrics | ไบโอเมทริกส์
+bioplastic | ไบโอพลาสติก
+BIOPOLIS | ไบโอโพลิส
+BIOTEC | ไบโอเทก
+biotechnology | ไบโอเทคโนโลยี
+bitcoin | บิตคอยน์
+BKK zero waste | บีเคเคซีโรเวสต์
+blank | แบลงก์
+block | บล็อก | หมายเหตุ: พจนานุกรม
+Blockchain | บล็อกเชน
+block vote | บล็อกโหวต
+Bluetooth | บลูทูท
+board | บอร์ด
+BOE | บีโออี
+boeing | โบอิง
+BOI | บีโอไอ
+booth | บูต
+booth | บูท
+border trade | บอร์เดอร์เทรด
+bottom up | บอตทอมอัป
+Boxer | บ็อกเซอร์
+boycott | บอยค็อต
+boycott | บอยค็อตต์
+brand | แบรนด์
+Brexit | เบร็กซิต
+brief | บรีฟ
+Broadband Seismograph Station | บอร์ดแบนด์เซสโมกราฟสเตชัน
+broadcast | บรอดแคสต์
+broadcasting | บรอดแคสติง
+budget | บัดเจ็ต
+buffer | บัฟเฟอร์
+buffet | บุฟเฟต์
+building | บิลดิง
+Bulldog | บุลล์ด็อก
+bull terrier | บุลล์เทร์เรีย
+bully | บุลลี
+burn scar | เบิร์นสการ์
+business | บิซิเนส
+business administration | บิซิเนสแอดมินิสเตรชัน
+Business @ the speech of thought | บิซิเนสแอตเดอะสปีชออฟทอต
+business unit | บิซิเนสยูนิต
+by pass | บายพาส
+cafe | คาเฟ
+caliber | แคลิเบอร์
+call center | คอลเซนเตอร์
+campaign | แคมเปญ
+Cancer Anywhere | แคนเซอร์แอนีแวร์
+candidate | แคนดิเดต
+capacity | คาแพซิตี
+capita | แคพิตา
+capture | แคปเชอร์
+car bomb | คาร์บอมบ์
+carbon credit | คาร์บอนเครดิต
+carbon dioxide | คาร์บอนไดออกไซด์ | หมายเหตุ: พจนานุกรม
+carbon neutrality | คาร์บอนนิวแทรลลิตี
+Carbon Neutrality Net Zero | คาร์บอนนิวแทรลลิตีเน็ตซีโร
+career path | แคเรียร์พาท/คาเรียร์พาท
+carry | แคร์รี
+case | เคส
+case by case | เคสบายเคส
+case ID | เคสไอดี
+case manager | เคสแมเนเจอร์
+cash | แคช
+cash flow | แคชโฟลว์
+cash out | แคชเอาต์
+casino | กาสิโน | หมายเหตุ: พจนานุกรม
+Cast Game | แคสต์เกม
+CAT | แคต
+catalog | แค็ตตาล็อก
+Catecholamine | แคเทโคลามิน
+CBAM | ซีแบม
+C-band | ซีแบนด์
+CBS | ซีบีเอส
+CDC | ซีดีซี
+CEDAW | ซีดอว์
+Cell Broadcast | เซลล์บรอดแคสต์
+Cell Broadcast Service | เซลล์บรอดแคสต์เซอร์วิซ
+censor | เซนเซอร์
+Center | เซนเตอร์
+Center for Southeast Asian Studies | เซนเตอร์ฟอร์เซาท์อีสต์อาเซียนสตัดดีส์
+Center of Disease Control and Prevention | เซ็นเตอร์ออฟดีซีสคอนโทรลแอนด์พรีเวนชัน
+centralized | เซนทรัลไลซด์
+Cer | เซอร์
+certificate | เซอร์ทิฟิเคต
+chainalysis | เชนาไลซีส
+challenge | แชลเลนจ์
+champ | แชมป์
+channel | แชนเนล
+chapter | แชปเตอร์
+charge | ชาร์จ
+chart | ชาร์ต
+chassis | แชสซี
+chatbot | แชตบอต
+ChatGPT | แชตจีพีที
+check | เช็ก
+check and balance | เช็กแอนด์บาลานซ์/เช็กแอนด์บาลันซ์
+check in | เช็กอิน
+chemical reaction | เคมีคัลรีแอ็กชัน
+chemo | คีโม
+Chicken Board | ชิกเกนบอร์ด
+chief innovation officer | อินโนเวชันออฟฟิซเซอร์
+China | ไชนา
+chip | ชิป
+Christopher Snowdon | คริสโตเฟอร์สโนว์ดัน
+chromebook | โครมบุ๊ก
+Cigalike | ซิการ์ไลก์
+Cigarette | ซิกาแร็ต
+Cigarette Liquid | ซิกาแร็ตลิควิด
+Citizen science | ซิติเซนไซเอนซ์
+city | ซิตี
+civilize | ซิวิไลซ์
+CJ | ซีเจ
+claim | เคลม
+classify | คลาสสิฟาย
+clear | เคลียร์
+click | คลิก
+climate action technology | ไคลเมตแอ็กชันเทคโนโลยี
+clip | คลิป
+cloud | คลาวด์
+CNG | ซีเอ็นจี
+coach | โคช
+Cobra Gold | คอบราโกลด์
+Coconut Board | โคโคนัตบอร์ด
+COD | ซีโอดี
+Code of Conduct | โคดออฟคอนดักต์
+Cofact | โคแฟ็กต์
+collaboration | คอลแลบอเรชัน/คอลแลโบเรชัน
+collateral base | คอลแลเทอรัลเบส
+collocation | คอลโลเคชัน
+Colombia | โคลอมเบีย
+combat | คอมแบต
+command | คอมมานด์
+Commerce | คอมเมิร์ซ
+commercialization | คอมเมอร์เชียไลเซชัน
+commercialize | คอมเมอร์เชียไลซ์
+commercial scale | คอมเมอร์เชียลสเกล
+commission | คอมมิสชัน
+commissioning | คอมมิสชันนิง
+communication process | คอมมิวนิเคชันโพรเซส
+Community | คอมมิวนิตี
+Community-Based Treatment | คอมมิวนิตีเบสต์ทรีตเมนต์
+compact | คอมแพ็กต์
+competence | คอมพีเทนซ์
+competency | คอมพิเทนซี
+competent | คอมพีเทนต์
+competitiveness | คอมเพทิทีฟเนส
+complex | คอมเพล็กซ์
+compliance | คอมไพลแอนซ์/คอมไพลอันซ์
+compliance audit | คอมไพลแอนซ์ออดิต/คอมไพลอันซ์ออดิต
+comply | คอมพลาย
+composite | คอมโพซิต
+compromise | คอมโพรไมส์
+Concentration | คอนเซนเทรชัน
+concept | คอนเซปต์
+concept idea | คอนเซปต์ไอเดีย
+concern | คอนเซิร์น
+concert | คอนเสิร์ต | หมายเหตุ: ศัพท์บัญญัติ
+concert hall | คอนเสิร์ตฮอล
+concrete | คอนกรีต | หมายเหตุ: พจนานุกรม
+condominium | คอนโดมิเนียม | หมายเหตุ: พจนานุกรม
+confirm | คอนเฟิร์ม
+conflict of interest | คอนฟลิกต์ออฟอินเทอเรสต์
+ConforAll | คอนฟอร์อล
+connection | คอนเน็กชัน
+connection per second | คอนเน็กชันเปอร์เซคันด์
+construction | คอนสตรักชัน
+consult | คอนซัลต์
+Consultation | คอนซัลเทชัน
+Consumer Association Of Singapore | คอนซูเมอร์แอสโซซิเอชันออฟอินโดนีเซีย
+consumption | คอนซัมป์ชัน
+contactless payment | คอนแทกต์เลสเพย์เมนต์
+container | คอนเทนเนอร์
+content | คอนเทนต์
+content creator | คอนเทนครีเอเตอร์
+Content provider | คอนเทนต์โพรไวเดอร์
+contingency | คอนทิเจนซี
+contract | คอนแทร็ก
+Convention | คอนเวนชัน
+cool japan | คูลเจแปน
+coordination | โคออร์ดิเนชัน
+COP | คอป
+copy | ก๊อบปี้
+copy and development | ก๊อปปี้แอนด์ดิเวลอปเมนต์
+copyleft | ก๊อบปี้เลฟต์
+copyright | ก๊อปปี้ไรต์
+core values | คอร์แวลูส์
+Cornell | คอร์เนลล์
+Corporate Income Tax : CIT | คอร์เปอเรตอินคัมแท็กซ์
+corvette | คอร์เวตต์
+cosmeceutical | คอสเมซูทิคัล
+cost | คอสต์
+cost unit | คอสต์ยูนิต
+council | เคาน์ซิล
+counter | เคาน์เตอร์
+coverage | คัฟเวอริจ
+COVID-19 | โควิด ๑๙
+CPI | ซีพีไอ
+CPR | ซีพีอาร์
+CPTPP | ซีพีทีพีพี
+craving | เครฟวิง
+creative commons | ครีเอทีฟคอมมอนส์
+creative thinking | ครีเอทีฟทิงกิง
+credit bank | เครดิตแบงก์
+crimes | ไครมส์
+criteria | ไครทีเรีย
+critical | คริติคัล
+crop | คร็อป
+crude | ครู้ด
+crypto | คริปโท
+Crypto Crime Report | คริปโทไครม์รีพอร์ต
+cryptocurrency | คริปโทเคอร์เรนซี
+CSR | ซีเอสอาร์ | หมายเหตุ: ศัพท์บัญญัติ 40 สาขาวิชา
+Cuisine | คิวซีน
+cumulate | คิวมิวเลต
+cup | คัป
+customary | คัสโตมารี
+Customary International Law | คัสโตมารีอินเตอร์แนชันนัลลอว์
+cutout | คัตเอาต์
+cyber | ไซเบอร์
+cybercrime | ไซเบอร์ไครม์
+DAISY | เดซี
+data | เดตา
+data center | เดตาเซนเตอร์
+data-driven | เดตาดริฟเวน
+data lake | เดตาเลก
+data space | เดตาสเปซ
+Days | เดส์
+deadline | เดดไลน์
+deal | ดีล
+Decade | เดเคด
+Decision Support System | ดีซิชันซัปพอร์ตซิสเตม
+deepfake | ดีปเฟก
+DeepSeek | ดีปซีก
+defend | ดีเฟนด์
+defense | ดีเฟนส์ | หมายเหตุ: คำนิยม
+delay transaction | ดีเลย์แทรนเซกชัน
+Deliver ability | ดิลิฟเวอร์อะบิลิตี
+delivery | ดิลิเวอรี
+Deloitte | ดีลอยต์
+Delta Works | เดลตาเวิกส์
+demand | ดีมานด์
+deposit | ดิพอซิต
+depot | ดีโป
+design | ดีไซน์
+destination | เดสติเนชัน
+detention | ดิเทนชัน
+Detroit | ดิทรอยต์
+developer | ดิเวลอปเปอร์
+development | ดิเวลอปเมนต์
+Development of Skill Development | ดีพาร์ตเมนต์ออฟสกิลดิเวลอปเมนต์
+deviant behavior | ดีวีแอนต์บีแฮฟวีเออร์
+Digital Cryptocurrency | ดิจิทัลคริปโทเคอร์เรนซี
+digital democracy | ดิจิทัลดิมอเครซี
+digital first | ดิจิทัลเฟิสต์
+Digital Footprint | ดิจิทัลฟุตพรินต์
+digital government | ดิจิทัลกัฟเวิร์นเมนต์
+Digital Government Agency | ดิจิทัลกัฟเวิร์นเมนต์เอเจนซี
+digital government awards | ดิจิทัลกัฟเวิร์นเมนต์อะวอดส์
+digital interactive | ดิจิทัลอินเทอแร็กทีฟ
+digital literacy | ดิจิทัลลิเทอเรซี
+digital token | ดิจิทัลโทเค็น
+digital wallet | ดิจิทัลวอลเล็ต
+digital wallet policy | ดิจิทัลวอลเล็ตพอลิซี
+direct | ไดเรกต์
+disaster | ดิซาสเตอร์
+discredit | ดิสเครดิต
+discrimination | ดิสคริมิเนชัน
+discuss | ดิสกัส
+diseases | ดิซีสส์
+Display Center | ดิสเพลย์เซนเตอร์
+disrupt | ดิสรัปต์
+Divo | ไดโว
+D-Lion | ดีไลออน
+domino | โดมิโน/ดอมิโน
+domino | โดมิโน
+Donald | ดอนัลด์
+Donald John Trump | ดอนัลด์ จอห์น ทรัมป์
+Donald Trump | ดอนัลด์ ทรัมป์
+Dongmei | ตงเหมย
+Double Deck | ดับเบิลเดก
+double majority | ดับเบิลมาจอริตี
+double simple | ดับเบิลซิมเพิล
+doubt | เดาต์
+downsize | ดาวน์ไซซ์
+drama | ดรามา
+dream team | ดรีมทีม
+drive | ไดรฟ์
+Drone | โดรน
+drop | ดร็อป
+drop helicopter money | ดร็อปเฮลิคอปเตอร์มันนี
+drop out | ดร็อปเอาต์
+dry port | ดรายพอร์ต
+DSI | ดีเอสไอ
+DTAC | ดีแทค
+DTI | ดีทีไอ
+dump | ดัมป์
+duty free | ดิวตีฟรี
+DX platform | ดีเอ็กซ์แพลตฟอร์ม
+early detection | เออร์ลีดิเทกชัน
+early retirement | เออร์ลีรีไทร์เมนต์
+eastern | อีสเทิร์น
+Eastern Economic Corridor | อิสเทิร์นอีคอนอมิกคอร์ริดอร์
+eAuction | อีอ็อกชัน
+eAudit | อีออดิต
+eBook | อีบุ๊ก
+echo chamber | เอ็กโคแชมเบอร์
+eCommerce | อีคอมเมิร์ซ
+eCommerce platform | อีคอมเมิร์ซแพลตฟอร์ม
+Economic | อีคอนอมิก
+economy | อีคอนอมี
+economy of scale | อีคอนอมีออฟสเกล
+ecosystem | อีโคซิสเตม
+Ecstasy | เอกส์ตาซี
+e-Customs | อีคัสตอมส์
+eDigital wallet | อีดิจิทัลวอลเล็ต
+Education | เอดูเคชัน
+EEC | อีอีซี
+EECI | อีอีซีไอ
+eEducation | อี-เอดูเคชัน
+effect | เอฟเฟกต์
+effective | เอฟเฟ็กทีฟ
+Effectiveness | เอฟเฟ็กทีฟเนสส์
+eFinance | อี-ไฟแนนซ์
+EGAT | อีแกต
+Egmont Group | เอกมอนต์กรุป
+EHIA | อีเอชไอเอ
+EIA | อีไอเอ
+electrical | อิเล็กทริคัล
+electronic | อิเล็กทรอนิกส์
+electronics | อิเล็กทรอนิกส์
+Elevation | เอลิเวชัน
+Elite | อีลีท
+elite card | อิลีทการ์ด
+El Niño | เอลนิญโญ
+Email | อีเมล
+embryo | เอ็มบริโอ | หมายเหตุ: ศััพท์บัญญัติ
+e-Money | อีมันนี
+enabler | เอเนเบลอร์
+encrypt | เอนคริปต์
+End of Life Vehicle | เอนด์ออฟไลฟ์วีฮีเคิล
+energy | เอเนอร์จี
+energy intensity | เอเนอร์จีอินเทนซิตี
+energy pool price | เอเนอร์จีพูลไพรซ์
+enforcement | เอนฟอร์ซเมนต์
+engaged | เอนเกจ
+engagement | เอนเกจเมนต์
+engine | เอนจิน
+engineer | เอนจิเนียร์
+enhanced | อินแฮนซด์
+EnPAT | เอนแพต
+ENTEC | เอนเทก
+entertainment | เอนเทอร์เทนเมนต์
+entertainment complex | เอนเทอร์เทนเมนต์คอมเพล็กซ์
+entrepreneur | ออนเทรเพรเนอร์
+eProcurement | อีโพรเคียวร์เมนต์
+equality | อีควอลิตี
+Equity | เอควิตี
+ERC sandbox | อีอาร์ซีแซนด์บ็อกซ์
+error | เอร์เรอร์
+e-Submission | อีซับมิสชัน
+ETDA | เอ็ตด้า
+ethereum | อีเทอเรียม
+ethnicity | เอทนิซิตี
+EV | อีวี
+EVAC | อีแว็ก
+EV conversion | อีวีคอนเวอร์ชัน
+Evening | อีฟนิง
+event | อีเวนต์
+everything | เอฟเวอรีทิง
+everything | เอฟรีทิง
+E-Wallet | อีวอลเล็ต
+Excel | เอกเซล
+exception | เอ็กซ์เซปชัน
+execution | เอกเซกคิวชัน
+executive | เอกเซกคิวทิฟ
+exit | เอกซิต
+expecting | เอกซ์เปกทิง
+Expo | เอกซ์โป
+export | เอ็กซ์ปอร์ต
+exporter | เอ็กซ์ปอร์เตอร์
+Extended | เอ็กซ์เทนเดด
+extra | เอกซทรา
+extrapolate | เอกซ์ทราโพเลต
+extreme | เอ็กซ์ตรีม
+Fabio | ฟาบีโอ
+facebook | เฟซบุ๊ก | หมายเหตุ: ศัพท์บัญญัติ
+Facebook live | เฟซบุ๊กไลฟ์
+Face To Face | เฟซทูเฟซ
+facilitate | ฟาซิลิเทต
+facilitator | ฟาซิลิเทเตอร์
+fact | แฟ็กต์
+fact finding | แฟกต์ไฟน์ดิง
+factor | แฟกเตอร์
+factory | แฟกทอรี
+factual | แฟ็กชวล
+failed state | เฟลด์สเตต
+fake GPS | เฟกจีพีเอส
+fake news | เฟกนิวส์
+family | แฟมิลี
+fan club | แฟนคลับ
+Far Eastern | ฟาร์อีสเทิร์น
+farmer | ฟาร์มเมอร์
+fast track | ฟาสต์แทร็ก
+fat | แฟต
+FATF | เอฟเอทีเอฟ
+father and mother | ฟาเทอร์แอนด์มาเทอร์
+fatigue | ฟาทีก
+FC | เอฟซี
+feasibility | ฟีซิบิลิตี
+feat | ฟีต
+feature | ฟีเชอร์
+Federation of Malaysian Consumers Associations | เฟดเดอเรชันออฟมาเลเซียคอนซูเมอร์แอสโซซิเอชัน
+feed | ฟีด
+feedback | ฟีดแบ็ก
+feeder | ฟีดเดอร์
+Feed-in Tariff | ฟีดอินแทรีฟ
+festival | เฟสติวัล
+fiber optic | ไฟเบอร์ออปติก
+fila – brasileiro | ฟีลา – บราซีเลย์โร
+file PDF | ไฟล์พีดีเอฟ
+filing | ไฟลิง
+filter | ฟิลเตอร์
+finance | ไฟแนนซ์
+financial | ไฟแนนเชียล
+financial audit | ไฟแนนเชียลออดิต
+Finished Goods | ฟินนิชด์กูดส์
+Fintech | ฟินเทค
+firewall | ไฟร์ลอล
+first | เฟิสต์
+fiscal | ฟิสกัล
+Fitch Rating | ฟิตช์เรตติง
+fix | ฟิกซ์
+fixed | ฟิกซด์
+flooding | ฟลัดดิง
+floodway | ฟลัดเวย์
+floor | ฟลอร์
+flow | โฟลว์
+Flows Decree | โฟลวส์ดิครี
+fluctuate | ฟลักทูเอต
+fluoxetine | ฟลูออกซิทีน
+FM | เอฟเอ็ม
+focal point | โฟคัลพ็อยนต์
+focus | โฟกัส | หมายเหตุ: พจนานุกรม
+focus group | โฟกัสกรุป
+follow up | ฟอลโลว์อัป
+font | ฟอนต์
+Food and Beverage | ฟูดแอนดเบฟเวอเรจ
+food technology | ฟูดเทคโนโลยี
+footage | ฟุตเทจ
+footnote | ฟุตโน้ต
+footpath | ฟุตพาท
+forecast | ฟอร์แคสต์
+form | ฟอร์ม
+formaldehyde | ฟอร์มาลดีไฮด์
+formal education | ฟอร์มัลเอดูเคชัน
+formalin | ฟอร์มาลิน
+formulation policy | ฟอร์มิวเลชันพอลิซี
+Fortuner | ฟอร์จูนเนอร์
+forward | ฟอร์เวิร์ด
+Fossil | ฟอสซิล
+Found | ฟาวนด์
+Foundation | เฟานเดชัน
+foundation | ฟาวน์เดชัน
+franchise | แฟรนไชส์
+Francis | ฟรานซิส
+Frankenstein | แฟรงเกนสไตน์
+fraud | ฟรอด
+free and fair | ฟรีแอนด์แฟร์
+freelance | ฟรีแลนซ์
+free style | ฟรีสไตล์
+freeze headcount | ฟรีซเฮดเคานต์
+Frigate | ฟริเกต
+frigate | เรือฟริเกต
+from | ฟรอม
+FTA | เอฟทีเอ
+FTI poll | เอฟทีไอโพล
+fuel tariff | ฟิวเอลแทรีฟ
+full | ฟุล
+full time | ฟุลไทม์
+funding | ฟันดิง
+funeral | ฟิวเนอรัล
+Furusato Nozei | ฟูรูซาโตะโนเซ
+gabion | เกเบียน
+galaxy | กาแล็กซี | หมายเหตุ: ศััพท์บัญญัติ
+gang | แก๊ง | หมายเหตุ: พจนานุกรม
+gap | แก็ป
+gasohol | แกโซฮอล
+gate | เกต
+gear | เกียร์ | หมายเหตุ: พจนานุกรม
+Gender Responsive Budgeting : GRB | เจนเดอร์เรสปอนซิฟบัดเจ็ตติง
+general principles on consumer protection | เจนเนอรัลพรินซิเพิลส์ออนคอนซูเมอร์โพรเทกชัน
+Generation | เจเนอเรชัน
+generic | เจเนอริก
+Genting Highland | เก็นติงไฮแลนด์
+Gen x | เจนเอ็กซ์
+Gen Y | เจนวาย
+Geological | จีโอลอจิคัล
+geopolitics | จีโอพอลิติกส์
+GFMIS | จีเอฟเอ็มไอเอส
+gifted | กิฟเต็ด
+GII | จีไอไอ
+Ginie | จินี
+GISTDA | จิสด้า
+global | โกลบอล/โกลบัล
+Global Social Network | โกลบัลโซเชียลเน็ตเวิร์ก
+Global South | โกลบัลเซาท์
+Global Statistic | โกลบัลสเตติสติก
+Glycerine | กลีเซอรีน
+Go Inter | โกอินเตอร์
+Golden Gun | โกลเดนกัน
+good governance | กู๊ดกัฟเวอร์แนนซ์
+Google | กูเกิล
+Google Earth | กูเกิลเอิร์ท
+Google Forms | กูเกิลฟอมส์
+Governance | กัฟเวอร์แนนซ์
+governing body | กัฟเวิร์นนิงบอดี
+government | กัฟเวิร์นเมนต์
+GPS | จีพีเอส
+grade C | เกรดซี
+graphic | กราฟิก
+gravity | แกรวิตี
+Greenland | กรีนแลนด์
+Greenpeace | กรีนพีซ
+Green Wave | กรีนเวฟ
+ground zero | กราวนด์ซีโร
+group | กรุป
+grouping | กรุปปิง
+growth | โกรว์ท
+guarantee | การันตี
+guide | ไกด์ | หมายเหตุ: พจนานุกรม
+guideline | ไกด์ไลน์
+guillotine | กิโยตีน | หมายเหตุ: พจนานุกรม
+Habitat | แฮบิแทต
+hack | แฮ็ก
+hackathon | แฮกกาทอน
+Hack Thailand | แฮ็กไทยแลนด์
+hall | ฮอล
+Hallyu | ฮัลลยู
+hand | แฮนด์
+handle | แฮนเดิล
+happy | แฮปปี
+harm reduction | ฮาร์มรีดักชัน
+Harry | แฮรี
+hashtag | แฮชแท็ก
+hawk | เครื่องฮอว์ก
+HDPE | เอชดีพีอี
+Health | เฮลท์
+healthy i-Work | เฮลทีไอเวิร์ก
+heated but not burn | ฮีตเต็ดบัตน็อตเบิร์น
+Heatstroke | ฮีตสโตรก
+Help T | เฮลป์ที
+heritage | เฮริทิจ
+hero | ฮีโร
+Hexoestrol | เฮกโซเอสตรอล
+high end | ไฮเอนด์ | หมายเหตุ: ศัพท์บัญญัติ
+Highlands | ไฮแลนดส์
+highlight | ไฮไลต์
+high technology | ไฮเทคโนโลยี
+Hindenburg | ฮินเดินบวร์ค
+history | ฮิสตอรี
+HIV | เอชไอวี
+Hokkaido | ฮกไกโด
+Hollywood | ฮอลลีวูด
+home school | โฮมสกูล
+homestay | โฮมสเตย์
+Honda | ฮอนด้า
+hospital | ฮอสปิทัล
+hosting | โฮสติง
+hotline | ฮอตไลน์
+hotspot | ฮอตสปอต
+House | เฮาส์
+House of Lords | เฮาส์ออฟลอดส์
+How to | ฮาวทู
+HSK | เอชเอสเค
+hub | ฮับ
+human | ฮิวแมน
+human skill | ฮิวแมนสกิล
+Hurricane | เฮอร์ริเคน
+Hwayang | ฮวายัง
+I | ไอ
+icon | ไอคอน
+idea | ไอเดีย
+idealistic | ไอเดียลลิสติก
+Identifying Predictors | ไอเดนทิฟายอิงพรีดิกเตอส์
+Ignite Thailand | อิกไนต์ไทยแลนด์
+Illinois State University | อิลินอยส์สเตตยูนิเวอร์ซิตี
+ILO | ไอแอลโอ | หมายเหตุ: ศัพท์บัญญัติ 40 สาขาวิชา
+IMD | ไอเอ็มดี
+IMF | ไอเอ็มเอฟ
+immunity | อิมมิวนิตี
+impact | อิมแพกต์
+Imperial College | อิมพีเรียลคอลเลจ
+import | อิมพอร์ต
+import content | อิมพอร์ตคอนเทนต์
+IMT - GT | ไอเอ็มที-จีที
+incentive | อินเซนทิฟ
+indemnity insurance | อินเดมนิตีอินชัวรันซ์
+indentify | ไอเดนทิฟาย
+independent | อินดิเพนเดนต์
+individent living | อินดิวิเดนต์ลิฟวิง
+industrial scale | อินดัสเตรียลสเกล
+industry | อินดัสตรี
+influencer | อินฟลูเอนเซอร์
+infographic | อินโฟกราฟิก
+infographic | กราฟิก
+information | อินฟอร์เมชัน
+information overload | อินฟอร์เมชันโอเวอร์โหลด
+infrastructure | อินฟราสตรักเชอร์
+initiate | อินิชีเอต
+innocence | อินโนเซนซ์
+innovation | อินโนเวชัน
+input | อินพุต
+Insanity is doing the samething | อินแซนิตีอีสดูอิงเดอะเซมทิง
+inside | อินไซด์
+Insights | อินไซตส์
+Instagram | อินสตาแกรม
+Institute | อินสติทิว
+insulation | อินซูเลชัน
+insulin | อินซูลิน
+integrated tourism | อินทิเกรตเตดทัวริซึม
+Integrity | อินเทกริตี
+inter | อินเตอร์
+interaction | อินเทอแร็กชัน
+interactive | อินเทอแร็กทีฟ
+interface | อินเทอร์เฟซ
+internate | อินเทอร์เน็ต
+International | อินเตอร์แนชันนัล
+international cooperation | อินเตอร์แนชันนัลโคโอเปอเรชัน
+internet | อินเทอร์เน็ต
+internet of things | อินเทอร์เน็ตออฟทิงส์
+Internet Protocol Television | อินเทอร์เน็ตโพรโทคอลเทเลวิชัน
+Inter-Parliamentary Union | อินเทอร์พาร์เลียเมนทารียูเนียน
+INTOSAI Governing Board | อินโตไซกัฟเวอร์นิงบอร์ด
+invented | อินเวนเต็ด
+investigate | อินเวสทิเกต
+investment | อินเวสต์เมนต์
+IOS | ไอโอเอส
+IOT | ไอโอที
+iPad | ไอแพด
+IP address | ไอพีแอดเดรส
+iPhone | ไอโฟน
+IPTV | ไอพีทีวี
+Iron Man | ไอรอนแมน
+IRPC | ไออาร์พีซี
+issue | อิสชู
+IT | ไอที
+ITA | ไอทีเอ
+ITA Awards | ไอทีเออะวอดส์
+ITC | ไอทีซี
+jackpot | แจ็กพอต
+J-Alert | เจ-อะเลิร์ต
+James Bond | เจมส์ บอนด์
+jerk | เจิร์ก
+Jernigan | เจอร์นิแกน
+jigsaw | จิกซอว์
+Jinxian Park | จินเซียนพาร์ก
+joint | จ็อยนต์
+Joint Action Plan | จ็อยนต์แอกชันแพลน
+joint committee | จ็อยนต์คอมมิตตี
+joint li | จ็อยนต์ไล
+joint operate | จ็อยนต์โอเปอเรต
+joint venture | จ็อยนต์เวนเจอร์
+joker | โจกเกอร์
+Journal | เจอร์นัล
+jump start | จัมป์สตาร์ต
+Jurassic | จูแรสซิก
+Justice Project | จัสติซโพรเจ็กต์
+Kamikaze | คามิกาเซะ
+keg | เคก
+Keidanren | เคดันเร็น
+key | คีย์
+keyword | คีย์เวิร์ด
+Khun Pro | คุณโปร
+kickoff | คิกออฟ
+kid station | คิดสเตชัน
+Kiken Yoshi Training | คิเกนโยชิเทรนนิง
+kind | ไคนด์
+King's College | คิงส์คอลเลจ
+Kings Roman | คิงส์โรมัน
+KK Park | เคเคพาร์ก
+knowhow | โนว์ฮาว
+knowledge | นอว์ลิดจ์
+knowledge based | นอว์ลิดจ์เบสด์
+Know Your Customer | โนว์ยัวร์คัสโตเมอร์
+Koh Kong | เกาะกง
+Konstanz | คอนสตันซ์
+Korean wave | โคเรียนเวฟ
+KPI | เคพีไอ
+KYT | เควายที
+Lab | แล็บ
+Labelling Accuracy | เลเบลลิงแอกคิวราซี
+lab scale | แล็บสเกล
+Land Bridge | แลนด์บริดจ์
+landing rights | แลนดิงไรตส์
+landmark | แลนด์มาร์ก
+land of smile | แลนด์ออฟสมาย
+landscape | แลนด์สเกป
+land use | แลนด์ยูส
+lane | เลนส์
+La Nina | ลานิญญา
+Lao Cai | เลาะไก่
+late | เลต | หมายเหตุ: พจนานุกรม
+Laws | ลอส์
+lead arranger | ลีดอาร์เรนเจอร์
+league | ลีก
+ledger | เลดเจอร์
+Letter from the Sun | เลตเตอร์ฟรอมเดอะซัน
+level | เลเวล
+LGBTQ | แอลจีบีทีคิว
+licence | ไลเซนส์
+license fee | ไลเซนส์ฟี
+lifestyle medicine | ไลฟ์สไตล์เมดิซิน
+light and sound | ไลต์แอนด์ซาวนด์
+lignite | ลิกไนต์
+like | ไลก์
+LINE | ไลน์
+LINE Official Account | ไลน์ออฟฟิเชียลแอกเคานต์
+link | ลิงก์
+liquidity | ลิควิดิตีแทร็ป
+Lisa Blackpink | ลิซา แบล็กพิงก์
+list | ลิสต์
+Lithium | ลิเทียม
+live commerce influencer | ไลฟ์คอมเมิร์ซอินฟลูเอนเซอร์
+living wage | ลิฟวิงเวจ
+LNG | แอลเอ็นจี | หมายเหตุ: ศัพท์บัญญัติ 40 สาขาวิชา
+LNG reloading | แอลเอ็นจีรีโลดดิง
+lobby | ล็อบบี
+Locals Thai PBS | โลคัลส์ไทยพีบีเอส
+location | โลเคชัน
+lock | ล็อก | หมายเหตุ: คำในพจนานุกรม ความ 2
+Lockdown | ล็อกดาวน์
+locked | ล็อกด์
+logistics | โลจิสติกส์
+logo | โลโก
+longevity hub | ลอนเจวิตีฮับ
+lot | ล็อต
+love scene | เลิฟซีน
+low carbon | โลว์คาร์บอน
+low cost | โลว์คอสต์
+low orbit | โลว์ออร์บิต
+LPG | แอลพีจี
+LPGA | แอลพีจีเอ
+macadamia | แมคาเดเมีย
+Machine | แมซีน
+machine | แมชีน
+Machine-readable | แมชีนรีดเอเบิล
+macro | แมโคร
+magik growth | แมจิกโกรว์ท
+maglev | แมกเลฟ
+maintenance | เมนเทแนนซ์
+Management | แมเนจเมนต์
+mandate | แมนเดต
+manipulate | แมนิพิวเลต
+Manufacturer to Consumer | แมนูแฟกเชอเรอร์ทูคอนซูเมอร์
+map | แม็ป
+Maquiladora | มากิลาโดรา
+MARA PATANI | มาราปาตานี
+mark | มาร์ก
+market failure | มาร์เก็ตเฟลเลียร์
+marketing | มาร์เกตติง/มาร์เก็ตติง
+Markets Act | มาร์เก็ตส์แอ็กต์
+Mask | แมสก์
+Maslow | มาสโลว
+match | แมตช์
+Matching | แมตชิง
+matching | แม็ตชิง
+material | แมทีเรียล
+maturity | มาชัวริตี
+McGill | แมกกิลล์
+Mckinsey | แม็กคินซีย์
+MCOT Family | เอ็มคอตแฟมิลี
+Measure | เมสเชอร์
+Mechanism | เมคานิซึม
+media literacy | มีเดียลิเทอเรซี
+medical hub | เมดิคัลฮับ
+member state representative | เมมเบอร์สเตตเรพริเซนเททีฟ
+mentor | เมนทอร์
+merchandise | เมอร์ชันไดส์
+merge | เมิร์จ
+message | เมสเซจ
+Meta | เมตา
+metering | มิเตอริง
+Methodology | เมทอดอโลจี
+Metre Gauge | มิเตอร์เกจ
+Mexico | เม็กซิโก
+microchip | ไมโครชิป
+micro cinema | ไมโครซิเนมา
+Milk Board | มิลก์บอร์ด
+mindset | ไมนด์เซต
+Minimize | มินิไมซ์
+minor vote | ไมเนอร์โหวต
+mix | มิกซ์
+MMS alert | เอ็มเอ็มเอสอะเลิร์ต
+MOA | เอ็มโอเอ
+mob | ม็อบ
+mobile | โมไบล์
+mobile baking | โมไบล์แบงกิง
+Mobility | โมบิลิตี
+mobilize | โมบิไลซ์
+modal | โมดัล
+mode | โหมด
+Model STRONG | โมเดลสตรอง
+modern trade | มอเดิร์นเทรด
+modified | มอดิฟายด์
+Mohan | หมัวฮาน
+monitor | มอนิเตอร์
+Monoclonal antibody | มอโนโคลนัลแอนติบอดี
+monorail | โมโนเรล
+Monsieur | เมอซีเยอ
+Montessori | มอนเตสโซรี
+MOOCs | มูกส์
+Moody’s | มูดดีส์
+Moody's Ratings | มูดีส์เรตติงส์
+moral hazard | มอรัลฮาซาร์ด
+Moscow | มอสโก
+MotoGP | โมโตจีพี
+MotoGP model | โมโตจีพีโมเดล
+Motorsport | มอเตอร์สปอร์ต
+motto | ม็อตโต
+MOU | เอ็มโอยู
+movement | มูฟเมนต์
+MTEC | เอ็มเทก
+MTFF | เอ็มทีเอฟเอฟ
+multidisciplinary | มัลติดิสซิพลินารี
+multilateralism | มัลติเลเทอรัลลิซึม
+multinational company | มัลติแนชันนัลคัมพานี
+multinomial | มัลติโนเมียล
+multiple alliance | มัลติเพิลอัลไลอันซ์
+multiplier | มัลติพลาย
+Music | มิวสิก
+mutual | มิวชวล
+MUX | มักซ์
+MV | เอ็มวี
+Myawaddy Downtown | เมียวดีดาวน์ทาวน์
+Myers | ไมเอิร์ส
+MySQL | มายเอสคิวแอล
+NANOTEC | นาโนเทค
+narrative | แนร์ระทิฟ
+NASA | นาซา
+nation | เนชัน
+National | แนชันนัล
+National Defence | แนชันนัลดีเฟนซ์
+National policy driver | แนชันนัลพอลิซีไดรฟ์เวอร์
+nation first | เนชันเฟิสต์
+nations | เนชันส์
+NATO | เนโต
+NCD | เอ็นซีดี
+Necessity | เนเซสซิตี
+NECTEC | เนคเทค
+negative list | เนกาทีฟลิสต์
+net | เน็ต
+Netflix | เน็ตฟลิกซ์
+net metering | เน็ตเมเทอร์ริง
+Net Zero | เน็ตซีโร
+Net zero emission | เน็ตซีโรอีมิสชัน
+neutral | นิวทรัล
+Neutrality | นิวแทรลิตี
+never | เนเวอร์
+New Car Assessment Program : NCAP | นิวคาร์แอสเซสเมนต์โปรแกรมเอ็นซีเอพี
+New Jersey | นิวเจอร์ซีย์
+new media | นิวมีเดีย
+New Normal | นิวนอร์มัล
+New S-Curve | นิวเอสเคิร์ฟ
+News media | นิวส์มีเดีย
+new supply chain | นิวซัปพลายเชน
+New York | นิวยอร์ก
+NGO | เอ็นจีโอ
+NGV | เอ็นจีวี
+nickname | นิกเนม
+nicotine | นิโคติน
+night | ไนต์
+Nikkei Asia | นิกเกอิ เอเชีย
+nominee | นอมินี
+Non-audit products | น็อนออดิตโพรดักส์
+non-bank | น็อนแบงก์
+Non-Communicable Diseases | น็อนคอมมิวนิเคเบิลดิซีสส์
+non-core | น็อนคอร์
+non legal binding | น็อนลีกัลไบน์ดิง
+non-native | น็อนเนทีฟ
+non-NATO ally | น็อนเนโตอัลไล
+non profit organization | น็อนโพรฟิตออร์แกไนเซชัน
+Non-Refoulement | น็อนรีเฟิลเมนต์
+non smart phone | น็อนสมาร์ตโฟน
+Non-Tariff | น็อนแทรีฟ
+non-visa | น็อนวีซา
+normal | นอร์มัล
+Notice | โนทิซ
+no vote | โนโหวต
+Nth room | เอนท์รูม
+Nurse | เนิร์ส
+nut | นอต | หมายเหตุ: พจนานุกรม
+nut | น็อต
+observe | ออบเซิร์ฟ
+OCA | โอซีเอ
+Occupational | ออกคิวเพชันนัล
+octopus | อ็อกโทปัส
+OECD | โออีซีดี
+offset | ออฟเซต
+off take | ออฟเทก
+OFOS | โอฟอส
+Olympic | โอลิมปิก | หมายเหตุ: พจนานุกรม
+Olympic Games | โอลิมปิกเกมส์
+Omakase | โอมากาเสะ
+Ombudsman | ออมบุดส์มัน
+Ombudsman | ออมบุดสแมน
+on air | ออนแอร์
+on demand | ออนดีมานด์
+one championship | วันแชมเปียนชิป
+one map | วันแม็ป
+one size fits all | วันไซซ์ฟิตส์ออล
+One Stop Alert | วันสต็อปอะเลิร์ต
+one stop service | วันสต็อปเซอร์วิซ
+online channel internet TV | ออนไลน์แชนแนล / อินเทอร์เน็ตทีวี
+onlyfans | โอนลีแฟนส์
+onsite | ออนไซต์
+open | โอเพน
+open government | โอเพนกัฟเวิร์นเมนต์
+open loop | โอเพนลูป
+open source | โอเพนซอร์ซ
+operate | โอเปอเรต/ออเพอเรต
+Operating | โอเปอเรติง
+operation | โอเปอเรชัน
+operation system | โอเปอเรชันซิสเตม/ออเพอเรชันซิสเตม
+operator | โอเปอเรเตอร์
+optic | อ็อปติก
+optic | ออปติก
+Optimus | ออปทิมัส
+option | อ็อปชัน
+order | ออร์เดอร์
+organic | ออร์แกนิก
+organize | ออร์แกไนซ์
+organizer | ออร์แกไนเซอร์
+Organophosphate | ออร์กาโนฟอสเฟต
+Origin | ออริจิน
+original | ออริจินัล
+Osaka | โอซากะ
+OTOP | โอทอป
+OTP | โอทีพี
+OTT | โอทีีที
+Ottawa Charter | ออตตาวาชาร์เตอร์
+outcome | เอาต์คัม
+Outreach | เอาต์รีช
+outsource | เอาต์ซอร์ซ
+over charge | โอเวอร์ชาร์จ
+over supply | โอเวอร์ซัปพลาย
+OV-Rapid Diagnosis Test | โอวีแรพิดไดอักโนซิสเทสต์
+Oxford | ออกซฟอร์ด
+Oxford University Innovation | ออกซฟอร์ดยูนิเวอร์ซิตีอินโนเวชัน
+package | แพ็กเกจ
+packaging | แพ็กเกจจิง
+page | เพจ
+page view | เพจวิว
+pain point | เพนพ็อยนต์
+paper | เพเปอร์
+paradigm shift | พาราไดม์ชิฟต์
+Paragraph | แพรากราฟ
+Paralympic | พาราลิมปิก
+Para Soil Cement | พาราซอยล์ซีเมนต์
+parent | แพเรนต์
+parks | พากส์
+Parliamentarians | พาร์เลียเมนแทเรียนส์
+part | พาร์ต
+Participation | พาทิซิเพชัน
+partner | พาร์ตเนอร์
+party list | ปาร์ตี้ลิสต์
+pass | พาส | หมายเหตุ: พจนานุกรม
+passive | พาสซีฟ
+passport | พาสปอร์ต
+pasteurize | พาสเจอร์ไรซ์
+patent | แพเทนต์/เพแทนต์
+pattern | แพตเทิร์น
+pay as you throw | เพย์แอสยูโทรว์
+payment system | เพย์เมนต์ซิสเตม
+PCU | พีซียู
+PD First | พีดีเฟิสต์
+PDP | พีดีพี
+PDPA | พีดีพีเอ
+peak | พีก
+peak hour | พีกอาวร์
+pedophilia | เพโดฟิเลีย
+peer to peer | เพียร์ทูเพียร์
+people’s parliament | พีเพิลส์พาร์เลียเมนต์
+percent | เปอร์เซ็นต์
+Perception | เพอร์เซปชัน
+performance audit | เพอร์ฟอร์แมนซ์ออดิต
+Personalized | เพอซันนัลไลด์
+Personalized | เพอร์ซันนัลไลซด์
+PGA | พีจีเอ
+phase | เฟส
+phishing | ฟิชชิง
+physical space | ฟิซิคัลสเปซ
+physical wallet | ฟิซิคัลวอลเลต
+pie chart | พายชาร์ต
+pilot | ไพล็อต
+pipeline | ไพป์ไลน์
+PISA | ปิซา | หมายเหตุ: คำศัพท์บัญญัติ
+piston | พิสตัน
+pit bull | พิตบุลล์
+pit bull terrier | พิตบุลล์เทร์เรีย
+pivot | พิเวิต
+place | เพลซ
+Planet | แพลเนต
+plastic surgery | พลาสติกเซอร์เจอรี
+platform | แพลตฟอร์ม | หมายเหตุ: ศัพท์บัญญัติ
+play save | เพลย์เซฟ
+pluralism | พลูรัลลิซึม
+pocket book | พ็อกเกตบุ๊ก
+Pod | พอด
+podcast | พอดแคสต์
+pod K | พอดเค
+Poipet | ปอยเปต
+policy | พอลิซี
+Policy Innovation | พอลิซีอินโนเวชัน
+Policy Watch | พอลิซีวอตช์
+political block | พอลิทิคัลบล็อก
+poll | โพล
+Pollutant | โพลลูทันต์
+Polluter Pays Principle | พอลลูเตอร์เพส์พรินซิเพิล
+polypropylene | พอลิโพรพิลีน
+pool | พูล
+pool gas | พูลก๊าซ/พูลแก๊ส
+poor's | พัวส์
+popular | พอปพิวลาร์
+position | โพซิชัน
+positive | โพซิทีฟ
+post | โพสต์
+Post Election | โพสต์อิเล็กชัน
+Post-Traumatic Stress Disorder | โพสต์ทรอแมติกสเตรสดิสออร์เดอร์
+potash | โพแทช
+poverty | พอเวอร์ตี
+power | เพาเวอร์
+PowerPoint | พาวเวอร์พ็อยนต์
+powers | พาวเวอส์
+powers and duties | พาวเวอส์แอนด์ดิวตีส์
+practicality | แพร็กทิคาลิตี
+practice | แพร็กทิซ
+precision farming | พรีซิชันฟาร์มมิง
+prejudice | เพรจูดิซ
+preparedness | พรีแพร์ดเนส
+present | พรีเซนต์
+presentation | พรีเซนเทชัน
+presumption of innocence | พรีซัมป์ชันออฟอินโนเซนซ์
+pretty | พริตตี
+pricing | ไพรซิง
+Pride Month | ไพรด์มันท์
+Primary care | ไพรมารีแคร์
+Prime | ไพรม์
+prime minister | ไพรม์มินิสเตอร์
+prime time | ไพรม์ไทม์
+print | พรินต์
+Print Circuit Board | พรินต์เซอร์กิตบอร์ด
+priority | ไพรออริตี
+Prisoner's dilemma | พริเซอเนอส์ไดเลมมา
+proactive | โพรแอกทีฟ
+probability | พร็อบอะบิลิตี
+problem state | พรอเบลมสเตต
+producer | โพรดิวเซอร์
+product | โพรดักต์
+Product Forecast | โพรดักต์ฟอร์แคสต์
+production | โพรดักชัน
+production house | โพรดักชันเฮาส์
+productive | โพรดักทิฟ
+productivity | โพรดักทิวิตี
+profile | โพรไฟล์
+Programme for International Student Assessment | โปรแกรมฟอร์อินเตอร์แนชันนัลสติวเดนต์แอสเซสเมนต์
+programmer | โปรแกรมเมอร์
+progress | โพรเกรส
+progressive rate | โพรเกรสซีฟเรต
+Project | โพรเจ็กต์
+project manager | โพรเจ็กต์แมเนจเจอร์
+project owner | โพรเจ็กต์โอนเนอร์
+promote | โพรโมต
+promotion | โพรโมชัน
+PromptPay | พร้อมเพย์
+property | พรอเพอร์ตี
+Propylene Glycol | โพรพิลีนไกลคอล
+Prosperity | พรอสเปริตี
+prosumer | โพรซูเมอร์
+Protestant | โปรเตสแตนต์
+protocol | โพรโทคอล
+proxies | พร็อกซีส์
+PTSD | พีทีเอสดี
+Public | พับลิก
+public hearing | พับลิกเฮียริง
+public safety first | พับลิกเซฟตีเฟิสต์
+public service | พับลิกเซอร์วิซ
+pure | เพียวร์
+put the right man on the right job | พุตเดอะไรต์แมนออนเดอะไรต์จ็อบ
+Pyrolysis | ไพโรไลซิส
+Python | ไพทอน
+QoS | คิวโอเอส
+QR Code | คิวอาร์โคด
+qualification | ควอลิฟิเคชัน
+qualifier | ควอลิไฟเออร์
+Quay Crane | คีย์เครน
+question mark | เควสชันมาร์ก
+quote | โควต
+Ractopamine | แร็กโทพามีน
+Ramadan | เราะมะฎอน
+Rangers | เรนเจอส์
+rape | เรป
+rapid test | แรพิดเทสต์
+rating | เรตติง
+rational | แรชันนัล
+Raven Test 2 | เรเวนเทสต์ทู
+R&D | อาร์แอนด์ดี
+reactor | รีแอ็กเตอร์
+ready | เรดดี
+realignment | เรียอะไลน์เมนต์
+realise | รีอะไลส์
+real sector | เรียลเซกเตอร์
+real time | เรียลไทม์
+Reciprocal Tariffs | ริซิโพรคัลแทรีฟส์
+Recognition | เรค็อกนิชัน
+recommendation | เรคอมเมนเดชัน
+record | เรกคอร์ด
+Records | เรกคอดส์
+recruit | รีครูต
+rectification | เร็กทิฟิเคชัน
+refer | รีเฟอร์
+regally | รีเกิลลี
+region | รีเจียน
+regional agenda | รีเจอนัลอะเจนดา
+register | รีจิสเตอร์ หรือ เรจิสเตอร์
+registration | เรจิสเตรชัน
+registry | เรจิสตรี
+regular flight | เรกิวลาร์ไฟลต์
+Regulation | เรกิวเลชัน
+regulator | เรกิวเลเตอร์
+Related | รีเลตเต็ด
+relationship | รีเลชันชิป
+Relevance | เรเลวันซ์
+remake | รีเมก
+remark | รีมาร์ก
+remote | รีโมต
+renal replacement therapy | รีนัลรีเพลซเมนต์เทอราปี
+renewable | รีนิวเอเบิล
+report | รีพอร์ต
+Request For Proposal | รีเควสต์ฟอร์พรอโพซัล
+requirement | รีไควร์เมนต์
+research | รีเซิร์ช
+reserve | รีเซิร์ฟ
+resilience | รีซิเลนซ์
+resistor | รีซิสเตอร์
+reskill | รีสกิล
+resort | รีสอร์ต
+Resource | รีซอร์ซ
+response | เรสปอนส์
+responsible | เรสปอนซิเบิล
+Restitution | เรสติทูชัน
+restraining | รีสเตรนนิง
+result | รีซัลต์
+results | รีซัลตส์
+return | รีเทิร์น
+reuters | รอยเตอส์
+Revenue | เรเวอนิว
+review | รีวิว
+review literature | รีวิวลิเทอเรเชอร์
+revisit model | รีวิซิตโมเดล
+revolving fund | ริวอลวิงฟันด์
+ribbon | ริบบิ้น
+riceberry | ไรซ์เบอร์รี
+rider | ไรเดอร์
+right | ไรต์
+right to be forgotten | ไรต์ทูบีฟอร์กอตเทน
+RIMES | ไรมส์
+Risks Ratings | ริสกส์เรตติงส์
+roadmap | โรดแม็ป
+road safety | โรดเซฟตี
+road show | โรดโชว์
+roaming | โรมมิง
+robot | โรบอต
+robotic | โรบอติก
+Rockstar | ร็อกสตาร์
+role model | โรลโมเดล
+roll | โรล
+romance scam | โรแมนซ์สแกม
+rottweiler | ร็อตต์ไวเลอร์
+round | ราวนด์
+route | รูต
+routing | เราติ้ง
+routing table | เราติงเทเบิล
+royalty | รอยัลตี
+Rule of Law | รูลออฟลอว์
+rupiah | รูเปีย
+sample | แซมเปิล
+sanction | แซงก์ชัน
+Sands | แซนดส์
+Sascha | ซาซา
+satellite | แซตเทิลไลต์
+satellite | แซตเทลไลต์
+save | เซฟ
+Savings | เซฟวิงส์
+scammer | สแกมเมอร์
+scan | สแกน
+Scania | สแกเนีย
+scenario | ซินารีโอ
+schedule | สเกดูล
+schizophrenia | สกิโซเฟรเนีย
+school | สกูล
+school bus | สกูลบัส
+school cluster | สกูลคลัสเตอร์
+science and technology excellence | ไซเอนซ์แอนด์เทคโนโลยีเอกเซลเลนซ์
+science park | ไซเอนซ์พาร์ก
+scoop | สกูป
+scope | สโกป
+scoring | สกอริง
+scorpion | สกอร์เปียน
+screw | สกรู
+sculptra | สกัลปตรา
+S-Curve | เอส-เคิร์ฟ
+SDGs | เอสดีจี
+SEA | เอสอีเอ
+sea canoe | ซีแคนู
+seafood | ซีฟูด
+SEA Games | ซีเกมส์
+seal | ซีล
+search | เซิร์ช
+second | เซกันด์
+Secondary | เซกันดารี
+second mover | เซกันด์มูฟเวอร์
+section | เซ็กชัน
+sector | เซ็กเตอร์
+security | ซีเคียวริตี
+SEED Thailand | ซีดไทยแลนด์
+segment | เซกเมนต์
+selection | ซีเล็กชัน
+self | เซลฟ์
+selfie | เซลฟี
+Self- Regulation -Report | เซลฟ์เรกิวเลชันรีพอร์ต
+semiconductor | เซมิคอนดักเตอร์
+Senate Channel | ซีเนตแชนเนล
+seniority | ซีเนียริตี
+sensitive | เซนซิทีฟ
+sentiment | เซนติเมนต์
+sequence | ซีเควนซ์
+series | ซีรีส์
+serious | ซีเรียส
+serve | เสิร์ฟ | หมายเหตุ: พจนานุกรม
+serve | เซิร์ฟ
+serve population | เซิร์ฟพอพิวเลชัน
+service | เซอร์วิซ
+service mind | เซอร์วิซไมนด์
+Services | เซอร์วิซเซส
+set | เซต
+set back | เซ็ตแบ็ก
+settlement | เซตเทิลเมนต์
+set zero | เซ็ตซีโร
+Seven-Eleven | เซเว่นอีเลฟเว่น
+Sewol | เซว็อล
+sex | เซ็กซ์
+sex toy | เซ็กซ์ทอย
+sexual | เซ็กชวล
+Shared Responsibility | แชร์เรสปอนซิบิลิตี
+Shenzhen | เชินเจิ้น
+Shibuya | ชิบูยะ
+Shifting | ชิฟติง
+shine muscat | ไชน์มัสแกต
+Shinkansen | ชิงกันเซ็น
+shipper | ชิปเปอร์
+shock | ช็อก | หมายเหตุ: พจนานุกรม
+shop | ช็อป
+Shopee | ช้อปปี
+short-term stimulus | ชอร์ตเทิร์มสติมิวลัส
+show | โชว์ | หมายเหตุ: พจนานุกรม
+showcase | โชว์เคส
+SIA | เอสไอเอ
+Sihanoukville | สีหนุวิลล์
+silence | ไซเลนซ์
+silicon valley | ซิลิคอนแวลลีย์
+Silk Road | ซิลก์โรด
+SIM box | ซิมบ็อกซ์
+sim card | ซิมการ์ด
+simple majority | ซิมเปิลมาจอริตี
+simple vote | ซิมเปิลโหวต
+simulate | ซิมิวเลต
+single sport | ซิงเกิลสปอร์ต
+sin tax | ซินแท็กซ์
+siren | ไซเรน | หมายเหตุ: พจนานุกรม
+Sister | ซิสเตอร์
+size | ไซซ์
+skill | สกิล
+skill labour | สกิลเลเบอร์
+Skill Mismatch | สกิลมิสแมตช์
+SLAPP | สแลปป์
+slide | สไลด์
+slot | สล็อต
+small | สมอล
+small cell | สมอลเซลล์
+smart | สมาร์ต
+Smart City | สมาร์ตซิตี
+smart farmer | สมาร์ตฟาร์มเมอร์
+smart greenhouse | สมาร์ตกรีนเฮาส์
+smartphone | สมาร์ตโฟน
+SME | เอสเอ็มอี
+SME bank | เอสเอ็มอีแบงก์
+SME D Jump | เอสเอ็มอีดีจัมป์
+smooth | สมูท
+SMS | เอสเอ็มเอส
+snatch | สแนตช์
+social | โซเชียล
+social listening | โซเชียลลิสเซินนิง
+social media | โซเชียลมีเดีย
+soft power | ซอฟต์พาวเวอร์
+software | ซอฟต์แวร์
+solar cell | โซลาร์เซลล์
+Solar Roof | โซลาร์รูฟ
+solar rooftop | โซลาร์รูฟท็อป
+solution | โซลูชัน
+solution journalism | โซลูชันเจอร์นัลลิซึม
+Sonora | โซโนรา
+source code | ซอร์ซโคด
+Southeast | เซาท์อีสต์
+Southeast Asia | เซาต์อีสต์เอเชีย
+South Sudan | เซาท์ซูดาน
+sovereignty | ซอฟรินติ
+speaker | สปีกเกอร์
+spec | สเปก
+special | สเปเชียล/สเปเซียล
+special economic zone | สเปเชียลอีคอนอมิกโซน
+spectrum analyzer | สเปกตรัมแอนาไลเซอร์
+speech | สปีช
+speed | สปีด
+sperm | สเปิร์ม
+Spider Man | สไปเดอร์แมน
+spirit | สปิริต
+Spirit of Asia | สปิริตออฟเอเชีย
+sponsor | สปอนเซอร์
+sport | สปอร์ต
+Sports | สปอตส์
+spot | สปอต/สป็อต
+spotlight | สป็อตไลต์
+stable | สเตเบิล
+stage | สเตจ
+stakeholder | สเตกโฮลเดอร์
+standard | สแตนดาร์ด
+standard operating procedure | สแตนดาร์ดโอเปอเรติงโพรซีเจอร์
+stand-in | สแตนด์อิน
+Stanford | สแตนฟอร์ด
+Starter | สตาร์ตเตอร์
+startup | สตาร์ตอัป
+state intervention | สเตตอินเทอร์เวนชัน
+statement | สเตตเมนต์
+step | สเต็ป
+sticker | สติกเกอร์
+stock | สต็อก
+Stockholm | สตอกโฮล์ม
+Stop | สต็อป
+story | สตอรี
+strategic | สแตรทิจิก
+strategy | สแตรทีจี
+streamer game | สตรีมเมอร์เกม
+streaming | สตรีมมิง
+Streaming platform | สตรีมมิงแพลตฟอร์ม
+strength | สเตรงท์
+strike | สไตรก์
+Strip | สตริป
+STRONG | สตรอง
+structure | สตรักเชอร์
+student | สติวเดนต์
+subconscious | ซับคอนเชียส
+submerse | ซับเมิร์ส
+suborbital | ซับออร์บิทัล
+subscribe | ซับสไกรบ์
+subset | ซับเซต
+subsidiarity | ซับซิดีแอริตี
+subsidize | ซับซิไดซ์
+sunset | ซันเซ็ต
+sunset industry | ซันเซตอินดัสตรี
+super | ซูเปอร์
+Super App | ซูเปอร์แอป
+super board | ซูเปอร์บอร์ด
+super car | ซูเปอร์คาร์
+superhero | ซูเปอร์ฮีโร
+superman | ซูเปอร์แมน
+supermarket | ซูเปอร์มาร์เก็ต
+supply | ซัปพลาย
+supply chain | ซัปพลายเชน
+support | ซัปพอร์ต
+surf | เซิร์ฟ
+surveillance | เซอร์เวลแลนซ์
+surveyor | เซอร์เวเยอร์
+Surveyors | เซอร์เวเยอส์
+Suspicious Transaction Report | ซีสปิเชียสทรานแซ็กชันรีพอร์ต
+sustainability | ซัสเตนอะบิลิตี
+sustainability | ซัสเตเนบิลิตี
+Sustainable | ซัสเตเนเบิล
+sustainable agriculture | ซัสเตนเนเบิลอะกรีคัลเจอร์
+synchronize | ซิงโครไนซ์
+synchrotron | ซิงโครตรอน
+synergy | ซีเนอร์จี
+synergy effect | ซีเนอร์จีเอฟเฟกต์
+system | ซิสเตม
+tablet | แท็บเล็ต
+TAC | ทีเอซี
+Taizhang | ไท่ฉาง
+take action | เทกแอ็กชัน
+talk of the week | ทอล์กออฟเดอะวีก
+Talk Only | ทอล์กโอนลี
+tank | แท็งก์
+target | ทาร์เกต
+target group | ทาร์เกตกรุป
+tariff | แทริฟ
+tator | เทเตอร์
+TCEB | ทีเซ็บ
+TDRI | ทีดีอาร์ไอ
+teacher | ทีชเชอร์
+Teach Less | ทีชเลส
+Teamwork | ทีมเวิร์ก
+technology | เทคโนโลยี | หมายเหตุ: พจนานุกรม
+telehealth | เทเลเฮลท์
+TeleMed | เทเลเมด
+telemedicine | เทเลเมดิซิน
+tenant | เทแนนต์
+Tencent | เทนเซ็นต์
+Tengku Abdul Kadir | เติงกูอับดุลกาดี ราจา
+Tenji blocks | เท็นจิบล็อกส์
+terminate | เทอร์มิเนต
+Term of Use | เทิร์มออฟยูส
+Tertiary | เทอร์เทียรี
+test | เทสต์
+text | เท็กซต์
+Thai chef | ไทยเชฟ
+ThaiD | ไทยดี
+Thailand Winter Festival | ไทยแลนด์วินเตอร์เฟสติวัล
+Thailand zero drop out | ไทยแลนด์ซีโรดร็อปเอาต์
+Thai MOOC | ไทยมุก
+Thainess | ไทยเนสส์
+Thai-PAN | ไทย-แพน
+Thai PBS | ไทยพีบีเอส
+Thai School Lunch | ไทยสกูลลันช์
+Thai startup | ไทยสตาร์ตอัป
+Thai touch | ไทยทัช
+Thai trend | ไทยเทรนด์
+The Beach | เดอะบีช
+The east land of smile | ดิอีสต์แลนด์ออฟสไมล์
+the loser | เดอะลูสเซอร์
+The Lost Decade | เดอะลอสต์เดเคด
+The Nation Maker | เดอะเนชันเมกเกอร์
+the right place and the right | เดอะไรต์เพลสแอนด์เดอะไรต์
+thesis | ทีซิส
+the winner | เดอะวินเนอร์
+think tank | ทิงก์แทงก์
+third party | เทิร์ดปาร์ตี้ | หมายเหตุ: หลักนิยม
+third party access framework guideline | เทิร์ดปาร์ตี้แอกเซสเฟรมเวิร์กไกด์ไลน์ | หมายเหตุ: หลัักนิยม
+third party payment | เทิร์ดปาร์ตี้เพย์เมนต์ | หมายเหตุ: หลักนิิยม
+three dimension | ทรีไดเมนชัน
+throw | โทรว์
+TIIS | ทีไอไอเอส
+TikTok | ติ๊กต๊อก
+Tik Tok | ติ๊กต๊อก
+timeline | ไทม์ไลน์
+Times | ไทมส์
+time to market | ไทม์ทูมาร์เก็ต
+title | ไทเทิล
+TMS | ทีเอสเอ็ม
+Tobacco | โทแบ็กโค
+Tobacco Research Paper Nicotine | โทแบ็กโครีเซิร์ซเพเปอร์นิโคติน
+TO BE NUMBER ONE | ทูบีนัมเบอร์วัน
+TOD | ทีโอดี
+Together | ทูเกเทอร์
+Tohoku | โทโอกุ
+token | โทเค็น
+Tokenization | โทเคไนเซชัน
+Tokushima | โทกุชิมะ
+top of mind | ท็อปออฟไมนด์
+TOR | ทีโออาร์
+tornado | ทอร์เนโด
+total saving | โททัลเซฟวิง
+tour | ทัวร์
+tourism | ทัวริซึม
+Tourist | ทัวริสต์
+tournament | ทัวร์นาเมนต์
+Tower and Tourism Development Index | ทาวเวอร์แอนด์ทัวริซึมดิเวลอปเมนต์อินเด็กซ์
+Towers | ทาวเวิอร์ส
+townhouse | ทาวน์เฮาส์
+toy pot | ทอยพ็อต
+TPA Code for LNG Terminal | ทีพีเอโคดฟอร์แอลเอ็นจีเทอร์มินัล
+TPchannel | ทีพีแชนเนล
+traceability | เทรซอะบิลิตี
+trace back | เทรซแบก
+Tracking | แทร็กกิง
+traditional media | เทรดิชันนัลมีเดีย
+traffic | แทรฟฟิก
+Traffy | ทราฟฟี่
+Traffy Fondue | ทราฟฟี่ฟองดูว์
+trailer | เทรลเลอร์
+train | เทรน
+trainer | เทรนเนอร์
+training | เทรนนิง
+Training for Trainer | เทรนนิงฟอร์เทรนเนอร์
+transaction | ทรานแซกชัน
+transform | ทรานส์ฟอร์ม
+transition period | ทรานซิชันพีเรียด
+transnational repression | ทรานแนชันนัลรีเพรสชัน
+transnational transfer | ทรานแนชันนัลทรานส์เฟอร์
+transparency | ทรานสแปเรนซี
+Transparency International | ทรานสแปเรนซีอินเตอร์แนชันนัล
+Transportation | ทรานสปอร์เทชัน
+transportation authority | ทรานสปอร์เทชันออทอริตี
+Transport Safety Management | ทรานสปอร์ตเซฟแมเนจเมนต์
+transshipment | ทรานส์ชิปเมนต์
+treatment | ทรีตเมนต์
+treaty of immunity | ทรีตีออฟอิมมิวนิตี
+trend | เทรนด์
+triangulation | ไตรแองกิวเลชัน
+Trichoderma | ไตรโคเดอร์มา
+trip | ทริป
+True Global Pollutant | ทรูโกลบัลโพลูทันต์
+TSO regulatory framework | ทีเอสโอเรกิวลาทอรีเฟรมเวิร์ก
+TTA | ทีทีเอ
+T-VER | ที-เวอร์
+twitter | ทวิตเตอร์
+two ways communication | ทูเวย์คอมมิวนิเคชัน
+UAV | ยูเอวี
+Udornmeanchey | อุดรมีชัย
+Ultimate | อัลทิเมต
+ultrasound | อัลตราซาวด์
+UN | ยูเอ็น
+uncertainty | อันเซอร์เทนตี
+underserve | อันเดอร์เซิร์ฟ
+undersupply | อันเดอร์ซัปพลาย
+Unexplained Wealth Oders | อันเอ็กซ์เพลนด์เวลท์ออร์เดอร์
+UNHCR | ยูเอ็นเอสซีอาร์
+Universal | ยูนิเวอร์ซัล
+university | ยูนิเวอร์ซิตี
+University of California, Berkeley | ยูนิเวอร์ซิตี ออฟ แคลิฟอร์เนีย เบิร์กลีย์
+University of London | ยูนิเวอร์ซิตีออฟลอนดอน
+University of Tokyo | ยูนิเวอร์ซิตีออฟโตเกียว
+unregistered | อันรีจิสเตอร์
+UNSCR | ยูเอ็นเอสซีอาร์
+unskill | อันสกิล
+untraceable | อันเทรซอะเบิล
+update | อัปเดต
+upgrade | อัปเกรด
+upskill | อัปสกิล
+Urban | เออร์บัน
+US | ยูเอส
+USAID | ยูเซด
+user | ยูสเซอร์
+USO | ยูโซ
+USO NET | ยูโซเน็ต
+utility green tariff | ยูทิลิตีกรีนแทรีฟ
+U-turn | ยูเทิร์น
+UV-C | ยูวี-ซี
+Valley | แวลลีย์
+value added | แวลูแอดเด็ด
+variable | แวเรียเบิล
+variety | วาไรตี
+VAT | แวต | หมายเหตุ: ศัพท์บัญญัติ
+VDO Call | วิดีโอคอล
+vendor | เวนเดอร์
+venture capital | เวนเชอร์แคพิทัล
+verify | เวริฟาย
+version | เวอร์ชัน
+victim | วิกทิม
+video call | วิดีโอคอล
+viewer | วิวเวอร์
+violent center | ไวโอเลนซ์เซนเตอร์
+viral | ไวรัล
+virtual | เวอร์ชวล
+Virtual Reality | เวอร์ชวลเรียลลิตี
+visa | วีซา
+Visa on Arrival | วีซาออนอาร์ไรวัล
+visa sanction | วีซาแซงก์ชัน
+Visa Schengen | วีซาเชงเกน
+visibility | วิซิบิลิตี
+Vladivostok | วลาดีวอสต็อก
+volume | วอลูม
+Volvo | วอลโว
+vote | โหวต | หมายเหตุ: พจนานุกรม
+vote mater | โหวตเมเตอร์
+voter | โหวตเตอร์
+waive | เวฟ
+walkin | วอล์กอิน
+walking street | วอล์กกิงสตรีต
+wallet | วอลเล็ต
+ward | วอร์ด
+warm | วอร์ม
+warning | วอร์นนิง
+warning system | วอร์นนิงซิสเตม
+war room | วอร์รูม
+Waseda | วาเซดะ
+Watch | วอตช์
+Waterfront | วอเตอร์ฟรอนต์
+Web Application | เว็บแอปพลิเคชัน
+webinar | เวบินาร์
+website | เว็บไซต์
+WeChat | วีแชต
+wellness | เวลเนส
+wellness economy | เวลเนสอีคอนอมี
+What does the evidence | วอตดาสดิเอวิเดนซ์
+What if | ว็อตอีฟ
+wheelchair | วีลแชร์
+wheeling charge | วีลลิงชาร์จ
+whip | วิป
+White | ไวต์
+WHO | ดับเบิลยูเอชโอ
+Wholesale Bank | โฮลเซลแบงก์
+WiFi | วายฟาย
+Win Win | วินวิน
+Wireless | ไวร์เลส
+With great power comes great responsibility | วิทเกรตพาวเวอร์คัมส์เกรตเรสปอนซิบิลิตี
+women and girls | วีเมนแอนด์เกิลส์
+woodball | วูดบอล
+work | เวิร์ก
+Work and Holiday Visa | เวิร์กแอนด์ฮอลิเดย์วีซา
+work life balance | เวิร์กไลฟ์บาลานซ์
+work permit | เวิร์กเพอร์มิต
+workshop | เวิร์กช็อป
+World | เวิลด์
+world disruption | เวิลด์ดิสรัปชัน
+World Economic Forum | เวิลด์อีคอนอมิกฟอรัม
+world ranking | เวิลด์แรงกิง
+World Wide Web | เวิลด์ไวด์เว็บ
+worm | เวิร์ม
+worst case | เวิสต์เคส
+worth | เวิร์ท
+WTO | ดับเบิลยูทีโอ
+www.erc.or.th | เวิล์ดไวด์เว็บดอตอีอาร์ซีดอตโออาร์ดอตทีเอช
+www.gprocurement.go.th | เวิลด์ไวด์เว็บจีโพรเคียวร์เมนต์ดอตทีเอช
+www.kpi.ac.th | เวิลด์ไวด์เว็บดอตเคพีไอดอตเอซีดอตทีเอช
+www.nacc.go.th | ดับเบิลยูดับเบิลยูดับเบิลยูดอตเอ็นเอซีซีดอตจีโอดอตทีเอช
+www.ombudsman.go.th | เวิล์ดไวด์เว็บดอตออมบุดส์มันดอตจีโอดอตทีเอช
+xerox | ซีร็อกซ์
+X-ray | เอกซเรย์ | หมายเหตุ: พจนานุกรม
+Yayasan Consumer Association Of Indonesia | ยายาซังคอนซูเมอร์แอสโซซิเอชันออฟอินโดนีเซีย
+year on year | เยียร์ออนเยียร์
+yes | เยส
+Yield | ยีลด์
+Yokohama | โยโกฮามะ
+you | ยู
+Youth Leadership | ยูทลีดเดอร์ชิป
+youths | ยูทส์
+YouTube | ยูทูบ
+Youtuber | ยูทูบเบอร์
+zero | ซีโร
+zero waste | ซีโรเวสต์
+zomby | ซอมบี้
+zone | โซน
+zone C | โซนซี
+zoning | โซนนิง
+zoom | ซูม
+TRUE | ทรู

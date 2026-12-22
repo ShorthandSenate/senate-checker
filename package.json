@@ -1,0 +1,17 @@
+{
+  "name": "senate-ai-studio-hub",
+  "version": "1.0.0",
+  "description": "Thai Senate Proofreading Knowledge Hub — Auto-Sync static .txt files for Google AI Studio URL Context",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync_all.js",
+    "sync:senators": "node scripts/scrape_senators.js",
+    "sync:kitwut": "node scripts/scrape_kitwut.js",
+    "sync:orst": "node scripts/verify_orst.js",
+    "build:rules": "node scripts/build_rules.js",
+    "dashboard": "node server/dashboard_server.js"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
