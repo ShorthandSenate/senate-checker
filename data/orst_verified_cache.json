@@ -101668,5 +101668,15 @@
     "coined_found": false,
     "coined_has_translit": false,
     "checked_at_ict": "2026-12-22 09:33 ICT"
+  },
+  "online channel internet TV|||ออนไลน์แชนเนล / อินเทอร์เน็ตทีวี": {
+    "thai": "ออนไลน์แชนเนล / อินเทอร์เน็ตทีวี",
+    "english": "online channel internet TV",
+    "verdict": "REQUIRE_PARENTHESIS",
+    "reason": "ไม่พบในพจนานุกรมฯ ๒๕๕๔/ศัพท์บัญญัติฯ",
+    "dict_found": false,
+    "coined_found": false,
+    "coined_has_translit": false,
+    "checked_at_ict": "2026-12-23 06:38 ICT"
   }
 }

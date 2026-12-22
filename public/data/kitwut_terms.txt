@@ -1,6 +1,6 @@
 # ฐานข้อมูลคำทับศัพท์ภาษาอังกฤษ คณะอนุกรรมาธิการตรวจรายงานการประชุมวุฒิสภา (กิจวุฒิ)
-Last Updated: 2026-12-22 08:37 ICT
-อัปเดตล่าสุด: 2026-12-22 08:37 ICT
+Last Updated: 2026-12-23 06:38 ICT
+อัปเดตล่าสุด: 2026-12-23 06:38 ICT
 แหล่งอ้างอิง: https://script.google.com/macros/s/AKfycbys0Za-MFF-_t3fTAZalfpBlGGmN-DmA6492verjmoQX7T7m_F4MdB-hlhat4FiuoWm/exec
 จำนวนคำทับศัพท์ทั้งหมด: 1817 รายการ
 รูปแบบ: ภาษาอังกฤษ | คำทับศัพท์ภาษาไทย | หมายเหตุ
@@ -1091,7 +1091,7 @@ one map | วันแม็ป
 one size fits all | วันไซซ์ฟิตส์ออล
 One Stop Alert | วันสต็อปอะเลิร์ต
 one stop service | วันสต็อปเซอร์วิซ
-online channel internet TV | ออนไลน์แชนแนล / อินเทอร์เน็ตทีวี
+online channel internet TV | ออนไลน์แชนเนล / อินเทอร์เน็ตทีวี
 onlyfans | โอนลีแฟนส์
 onsite | ออนไซต์
 open | โอเพน
