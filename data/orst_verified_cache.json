@@ -101678,5 +101678,15 @@
     "coined_found": false,
     "coined_has_translit": false,
     "checked_at_ict": "2026-12-23 06:38 ICT"
+  },
+  "incentive|||อินเซนทีฟ": {
+    "thai": "อินเซนทีฟ",
+    "english": "incentive",
+    "verdict": "REQUIRE_PARENTHESIS",
+    "reason": "ศัพท์บัญญัติฯ มีเฉพาะคำแปล (ตัวล่อ, สิ่งจูงใจภายนอก)",
+    "dict_found": false,
+    "coined_found": true,
+    "coined_has_translit": false,
+    "checked_at_ict": "2026-12-25 06:20 ICT"
   }
 }

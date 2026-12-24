@@ -1,12 +1,12 @@
 {
-  "last_checked_ict": "2026-12-24 06:37 ICT",
+  "last_checked_ict": "2026-12-25 06:20 ICT",
   "sources": {
     "senators": {
       "file": "data/senators.txt",
       "count": 200,
       "status": "ok",
       "last_updated_ict": "2026-12-22 08:34 ICT",
-      "checked_at_ict": "2026-12-24 06:37 ICT"
+      "checked_at_ict": "2026-12-25 06:20 ICT"
     },
     "orst_verified": {
       "file": "data/orst_verified.txt",
@@ -14,22 +14,22 @@
       "no_parenthesis_count": 163,
       "require_parenthesis_count": 1665,
       "status": "ok",
-      "last_updated_ict": "2026-12-23 06:38 ICT",
-      "checked_at_ict": "2026-12-24 06:37 ICT"
+      "last_updated_ict": "2026-12-25 06:20 ICT",
+      "checked_at_ict": "2026-12-25 06:20 ICT"
     },
     "rules_update": {
       "file": "data/rules_update.txt",
       "count": 173,
       "status": "ok",
       "last_updated_ict": "2026-12-22 13:09 ICT",
-      "checked_at_ict": "2026-12-24 06:37 ICT"
+      "checked_at_ict": "2026-12-25 06:20 ICT"
     },
     "kitwut_terms": {
       "file": "data/kitwut_terms.txt",
       "count": 1817,
       "status": "ok",
-      "last_updated_ict": "2026-12-23 06:38 ICT",
-      "checked_at_ict": "2026-12-24 06:37 ICT"
+      "last_updated_ict": "2026-12-25 06:20 ICT",
+      "checked_at_ict": "2026-12-25 06:20 ICT"
     },
     "orst_full_master": {
       "file": "data/orst_full_master.txt",
