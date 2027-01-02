@@ -1,12 +1,13 @@
 {
-  "last_checked_ict": "2027-01-01 06:58 ICT",
+  "last_checked_ict": "2027-01-02 07:24 ICT",
   "sources": {
     "senators": {
       "file": "data/senators.txt",
-      "count": 200,
-      "status": "ok",
+      "count": 16,
+      "status": "warning_kept_previous",
       "last_updated_ict": "2026-12-22 08:34 ICT",
-      "checked_at_ict": "2027-01-01 06:58 ICT"
+      "checked_at_ict": "2027-01-02 07:24 ICT",
+      "warning": "[SAFETY GUARD] senators.txt: fetched 16 records (< min 150). Keeping previous file."
     },
     "orst_verified": {
       "file": "data/orst_verified.txt",
@@ -15,21 +16,21 @@
       "require_parenthesis_count": 1665,
       "status": "ok",
       "last_updated_ict": "2026-12-25 06:20 ICT",
-      "checked_at_ict": "2027-01-01 06:58 ICT"
+      "checked_at_ict": "2027-01-02 07:24 ICT"
     },
     "rules_update": {
       "file": "data/rules_update.txt",
       "count": 173,
       "status": "ok",
       "last_updated_ict": "2026-12-22 13:09 ICT",
-      "checked_at_ict": "2027-01-01 06:58 ICT"
+      "checked_at_ict": "2027-01-02 07:24 ICT"
     },
     "kitwut_terms": {
       "file": "data/kitwut_terms.txt",
       "count": 1817,
       "status": "ok",
       "last_updated_ict": "2026-12-25 06:20 ICT",
-      "checked_at_ict": "2027-01-01 06:58 ICT"
+      "checked_at_ict": "2027-01-02 07:24 ICT"
     },
     "orst_full_master": {
       "file": "data/orst_full_master.txt",
